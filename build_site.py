@@ -16,15 +16,23 @@ DOWNLOAD_FILENAMES = ('country.json',) + tuple(
 
 def validate_downloads(root, code, data):
     # The client constructs these canonical URLs when a format is selected.
-    files = data['files']
+    files = data.get('files')
+    if not isinstance(files, dict):
+        raise ValueError(f'{code}: missing or invalid manifest files mapping')
     for filename in DOWNLOAD_FILENAMES:
         if filename not in files:
             raise ValueError(f'{code}: missing manifest download {filename}')
         if files[filename] != f'countries/{code}/{filename}':
             raise ValueError(f'{code}: unexpected path for {filename}')
-    if data['routeros'] != f'countries/{code}/list.rsc':
+    unexpected = files.keys() - DOWNLOAD_FILENAMES
+    if unexpected:
+        raise ValueError(f'{code}: unsupported manifest downloads: {", ".join(sorted(unexpected))}')
+    if 'routeros' not in data:
+        raise ValueError(f'{code}: missing manifest download list.rsc (routeros)')
+    routeros = data['routeros']
+    if routeros != f'countries/{code}/list.rsc':
         raise ValueError(f'{code}: unexpected combined RouterOS path')
-    for path in (*files.values(), data['routeros']):
+    for path in (*files.values(), routeros):
         if not (root / path).is_file():
             raise ValueError(f'Missing download: {path}')
 
@@ -70,4 +78,3 @@ if __name__ == '__main__':
     p.add_argument('--output', type=Path, default=Path('_site'))
     args = p.parse_args()
     build(args.root, args.output)
-
