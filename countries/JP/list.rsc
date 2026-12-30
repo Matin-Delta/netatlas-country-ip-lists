@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/jp
 # Data: https://netatlas.negincloud.com/json_lists/jp.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3207 | IPv6 prefixes: 669
+# IPv4 prefixes: 3204 | IPv6 prefixes: 668
 /ip firewall address-list remove [/ip firewall address-list find list=JP]
 /ip firewall address-list
 :do { add address=1.0.16.0/20 list=JP} on-error={}
@@ -41,7 +41,6 @@
 :do { add address=23.131.108.0/24 list=JP} on-error={}
 :do { add address=23.131.136.0/24 list=JP} on-error={}
 :do { add address=23.137.68.0/24 list=JP} on-error={}
-:do { add address=23.137.116.0/24 list=JP} on-error={}
 :do { add address=23.142.132.0/24 list=JP} on-error={}
 :do { add address=23.159.40.0/24 list=JP} on-error={}
 :do { add address=23.166.44.0/24 list=JP} on-error={}
@@ -1671,7 +1670,6 @@
 :do { add address=141.229.40.0/23 list=JP} on-error={}
 :do { add address=141.229.102.0/23 list=JP} on-error={}
 :do { add address=142.91.104.0/21 list=JP} on-error={}
-:do { add address=142.249.204.0/22 list=JP} on-error={}
 :do { add address=143.90.0.0/16 list=JP} on-error={}
 :do { add address=143.94.0.0/16 list=JP} on-error={}
 :do { add address=143.125.0.0/16 list=JP} on-error={}
@@ -2300,7 +2298,6 @@
 :do { add address=194.246.40.0/22 list=JP} on-error={}
 :do { add address=195.78.48.0/23 list=JP} on-error={}
 :do { add address=195.181.224.0/20 list=JP} on-error={}
-:do { add address=198.28.0.0/22 list=JP} on-error={}
 :do { add address=198.56.20.0/23 list=JP} on-error={}
 :do { add address=198.74.24.0/23 list=JP} on-error={}
 :do { add address=198.135.36.0/22 list=JP} on-error={}
@@ -3864,7 +3861,6 @@
 :do { add address=240f::/23 list=JP} on-error={}
 :do { add address=2602:f29d::/40 list=JP} on-error={}
 :do { add address=2602:f614::/40 list=JP} on-error={}
-:do { add address=2602:f688::/32 list=JP} on-error={}
 :do { add address=2602:f75d::/36 list=JP} on-error={}
 :do { add address=2602:f780::/36 list=JP} on-error={}
 :do { add address=2602:f796::/40 list=JP} on-error={}

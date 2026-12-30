@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/tz
 # Data: https://netatlas.negincloud.com/json_lists/tz.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 197 | IPv6 prefixes: 81
+# IPv4 prefixes: 198 | IPv6 prefixes: 81
 /ip firewall address-list remove [/ip firewall address-list find list=TZ]
 /ip firewall address-list
 :do { add address=41.59.0.0/16 list=TZ} on-error={}
@@ -39,6 +39,7 @@
 :do { add address=102.165.191.0/24 list=TZ} on-error={}
 :do { add address=102.177.80.0/21 list=TZ} on-error={}
 :do { add address=102.200.0.0/22 list=TZ} on-error={}
+:do { add address=102.200.68.0/22 list=TZ} on-error={}
 :do { add address=102.200.171.0/24 list=TZ} on-error={}
 :do { add address=102.200.208.0/22 list=TZ} on-error={}
 :do { add address=102.201.171.0/24 list=TZ} on-error={}

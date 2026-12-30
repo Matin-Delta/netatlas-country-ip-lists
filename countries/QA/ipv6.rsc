@@ -5,6 +5,7 @@ add list="qa_ipv6" address=2001:678:ed8::/48
 add list="qa_ipv6" address=2001:7f8:ed::/48
 add list="qa_ipv6" address=2001:7f8:162::/47
 add list="qa_ipv6" address=2001:1a10::/29
+add list="qa_ipv6" address=2001:3680::/32
 add list="qa_ipv6" address=2a00:7be0::/32
 add list="qa_ipv6" address=2a00:f0e0::/32
 add list="qa_ipv6" address=2a02:4440::/32

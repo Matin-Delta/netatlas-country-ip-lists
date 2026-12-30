@@ -2,10 +2,11 @@
 # Source: https://netatlas.negincloud.com/downloads/vn
 # Data: https://netatlas.negincloud.com/json_lists/vn.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1275 | IPv6 prefixes: 963
+# IPv4 prefixes: 1274 | IPv6 prefixes: 961
 /ip firewall address-list remove [/ip firewall address-list find list=VN]
 /ip firewall address-list
 :do { add address=1.52.0.0/14 list=VN} on-error={}
+:do { add address=2.152.112.0/20 list=VN} on-error={}
 :do { add address=14.0.16.0/20 list=VN} on-error={}
 :do { add address=14.160.0.0/11 list=VN} on-error={}
 :do { add address=14.224.0.0/11 list=VN} on-error={}
@@ -1009,7 +1010,6 @@
 :do { add address=160.30.204.0/23 list=VN} on-error={}
 :do { add address=160.30.252.0/22 list=VN} on-error={}
 :do { add address=160.187.0.0/22 list=VN} on-error={}
-:do { add address=160.187.10.0/23 list=VN} on-error={}
 :do { add address=160.187.38.0/23 list=VN} on-error={}
 :do { add address=160.187.58.0/23 list=VN} on-error={}
 :do { add address=160.187.74.0/23 list=VN} on-error={}
@@ -1017,7 +1017,6 @@
 :do { add address=160.187.88.0/22 list=VN} on-error={}
 :do { add address=160.187.94.0/24 list=VN} on-error={}
 :do { add address=160.187.104.0/23 list=VN} on-error={}
-:do { add address=160.187.114.0/23 list=VN} on-error={}
 :do { add address=160.187.120.0/22 list=VN} on-error={}
 :do { add address=160.187.146.0/23 list=VN} on-error={}
 :do { add address=160.187.148.0/23 list=VN} on-error={}
@@ -1531,7 +1530,6 @@
 :do { add address=2001:df4:47c0::/48 list=VN} on-error={}
 :do { add address=2001:df4:4940::/48 list=VN} on-error={}
 :do { add address=2001:df4:49c0::/48 list=VN} on-error={}
-:do { add address=2001:df4:4ec0::/48 list=VN} on-error={}
 :do { add address=2001:df4:5040::/48 list=VN} on-error={}
 :do { add address=2001:df4:50c0::/48 list=VN} on-error={}
 :do { add address=2001:df4:5740::/48 list=VN} on-error={}
@@ -2062,7 +2060,6 @@
 :do { add address=2401:9f60::/32 list=VN} on-error={}
 :do { add address=2401:b5c0::/32 list=VN} on-error={}
 :do { add address=2401:b800::/32 list=VN} on-error={}
-:do { add address=2401:c120::/32 list=VN} on-error={}
 :do { add address=2401:c440::/32 list=VN} on-error={}
 :do { add address=2401:c660::/32 list=VN} on-error={}
 :do { add address=2401:c760::/32 list=VN} on-error={}

@@ -24,6 +24,7 @@ add list="cm_ipv4" address=41.217.148.0/22
 add list="cm_ipv4" address=41.223.28.0/22
 add list="cm_ipv4" address=102.132.16.0/20
 add list="cm_ipv4" address=102.135.189.0/24
+add list="cm_ipv4" address=102.200.62.0/23
 add list="cm_ipv4" address=102.201.29.0/24
 add list="cm_ipv4" address=102.203.180.0/22
 add list="cm_ipv4" address=102.204.240.0/22

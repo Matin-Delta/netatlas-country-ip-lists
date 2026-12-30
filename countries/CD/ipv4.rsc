@@ -22,6 +22,7 @@ add list="cd_ipv4" address=102.67.60.0/22
 add list="cd_ipv4" address=102.68.56.0/21
 add list="cd_ipv4" address=102.68.152.0/22
 add list="cd_ipv4" address=102.135.176.0/21
+add list="cd_ipv4" address=102.200.64.0/22
 add list="cd_ipv4" address=102.201.4.0/22
 add list="cd_ipv4" address=102.202.248.0/22
 add list="cd_ipv4" address=102.203.4.0/22

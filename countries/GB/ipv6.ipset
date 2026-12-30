@@ -664,7 +664,6 @@ add gb_ipv6 2a01:e200::/29 -exist
 add gb_ipv6 2a01:e840::/32 -exist
 add gb_ipv6 2a01:e980::/29 -exist
 add gb_ipv6 2a01:eb80::/29 -exist
-add gb_ipv6 2a01:ecc0::/29 -exist
 add gb_ipv6 2a01:ee80::/32 -exist
 add gb_ipv6 2a01:f480::/32 -exist
 add gb_ipv6 2a01:f8c0::/29 -exist

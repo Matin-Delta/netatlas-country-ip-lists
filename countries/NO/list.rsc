@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/no
 # Data: https://netatlas.negincloud.com/json_lists/no.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1271 | IPv6 prefixes: 459
+# IPv4 prefixes: 1271 | IPv6 prefixes: 457
 /ip firewall address-list remove [/ip firewall address-list find list=NO]
 /ip firewall address-list
 :do { add address=2.58.24.0/22 list=NO} on-error={}
@@ -1322,7 +1322,6 @@
 :do { add address=2001:67c:c60::/48 list=NO} on-error={}
 :do { add address=2001:67c:d38::/48 list=NO} on-error={}
 :do { add address=2001:67c:ddc::/48 list=NO} on-error={}
-:do { add address=2001:67c:e88::/48 list=NO} on-error={}
 :do { add address=2001:67c:eb8::/48 list=NO} on-error={}
 :do { add address=2001:67c:f90::/48 list=NO} on-error={}
 :do { add address=2001:67c:1070::/47 list=NO} on-error={}
@@ -1369,7 +1368,6 @@
 :do { add address=2001:67c:2cf0::/48 list=NO} on-error={}
 :do { add address=2001:67c:2d68::/48 list=NO} on-error={}
 :do { add address=2001:67c:2f74::/48 list=NO} on-error={}
-:do { add address=2001:67c:2ff8::/48 list=NO} on-error={}
 :do { add address=2001:700::/32 list=NO} on-error={}
 :do { add address=2001:7f8:12::/48 list=NO} on-error={}
 :do { add address=2001:7f8:41::/48 list=NO} on-error={}

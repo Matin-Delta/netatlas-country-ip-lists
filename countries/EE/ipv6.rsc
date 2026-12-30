@@ -18,6 +18,7 @@ add list="ee_ipv6" address=2001:67c:16cc::/48
 add list="ee_ipv6" address=2001:67c:2098::/48
 add list="ee_ipv6" address=2001:67c:23d4::/48
 add list="ee_ipv6" address=2001:67c:2618::/48
+add list="ee_ipv6" address=2001:67c:2c1c::/48
 add list="ee_ipv6" address=2001:7d0::/32
 add list="ee_ipv6" address=2001:7f8:15::/48
 add list="ee_ipv6" address=2001:7f8:50::/48

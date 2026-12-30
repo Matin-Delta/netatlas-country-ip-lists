@@ -1109,6 +1109,9 @@ add list="us_ipv6" address=2602:81f:c000::/44
 add list="us_ipv6" address=2602:81f:d000::/44
 add list="us_ipv6" address=2602:81f:e000::/44
 add list="us_ipv6" address=2602:81f:f000::/44
+add list="us_ipv6" address=2602:f206::/40
+add list="us_ipv6" address=2602:f207::/40
+add list="us_ipv6" address=2602:f208::/40
 add list="us_ipv6" address=2602:f209::/40
 add list="us_ipv6" address=2602:f20a::/40
 add list="us_ipv6" address=2602:f20b::/40
@@ -2077,6 +2080,7 @@ add list="us_ipv6" address=2602:f682::/36
 add list="us_ipv6" address=2602:f685::/40
 add list="us_ipv6" address=2602:f686::/40
 add list="us_ipv6" address=2602:f687::/40
+add list="us_ipv6" address=2602:f688::/32
 add list="us_ipv6" address=2602:f689::/36
 add list="us_ipv6" address=2602:f68b::/40
 add list="us_ipv6" address=2602:f68c::/40
@@ -4863,6 +4867,7 @@ add list="us_ipv6" address=2605:c0::/32
 add list="us_ipv6" address=2605:100::/32
 add list="us_ipv6" address=2605:160::/32
 add list="us_ipv6" address=2605:1c0::/32
+add list="us_ipv6" address=2605:200::/32
 add list="us_ipv6" address=2605:240::/32
 add list="us_ipv6" address=2605:280::/32
 add list="us_ipv6" address=2605:2c0::/32
@@ -7958,6 +7963,7 @@ add list="us_ipv6" address=2620:a:a000::/48
 add list="us_ipv6" address=2620:a:c000::/48
 add list="us_ipv6" address=2620:a:e000::/48
 add list="us_ipv6" address=2620:b::/48
+add list="us_ipv6" address=2620:b:2000::/48
 add list="us_ipv6" address=2620:b:4000::/48
 add list="us_ipv6" address=2620:b:6000::/48
 add list="us_ipv6" address=2620:b:8000::/48

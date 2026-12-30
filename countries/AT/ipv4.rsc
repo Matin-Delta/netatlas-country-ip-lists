@@ -669,6 +669,7 @@ add list="at_ipv4" address=152.89.72.0/22
 add list="at_ipv4" address=152.89.220.0/22
 add list="at_ipv4" address=152.89.224.0/22
 add list="at_ipv4" address=153.56.192.0/21
+add list="at_ipv4" address=153.70.96.0/19
 add list="at_ipv4" address=153.92.112.0/21
 add list="at_ipv4" address=155.73.0.0/16
 add list="at_ipv4" address=155.133.24.0/23
@@ -877,7 +878,6 @@ add list="at_ipv4" address=185.106.188.0/22
 add list="at_ipv4" address=185.106.248.0/22
 add list="at_ipv4" address=185.108.200.0/22
 add list="at_ipv4" address=185.110.136.0/22
-add list="at_ipv4" address=185.111.124.0/22
 add list="at_ipv4" address=185.111.144.0/22
 add list="at_ipv4" address=185.113.100.0/22
 add list="at_ipv4" address=185.114.225.0/24

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/br
 # Data: https://netatlas.negincloud.com/json_lists/br.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5237 | IPv6 prefixes: 8979
+# IPv4 prefixes: 5237 | IPv6 prefixes: 8984
 /ip firewall address-list remove [/ip firewall address-list find list=BR]
 /ip firewall address-list
 :do { add address=23.143.252.0/24 list=BR} on-error={}
@@ -13155,7 +13155,6 @@
 :do { add address=2804:89c8::/32 list=BR} on-error={}
 :do { add address=2804:89d4::/32 list=BR} on-error={}
 :do { add address=2804:89d8::/32 list=BR} on-error={}
-:do { add address=2804:89dc::/32 list=BR} on-error={}
 :do { add address=2804:89e4::/32 list=BR} on-error={}
 :do { add address=2804:89e8::/32 list=BR} on-error={}
 :do { add address=2804:89ec::/32 list=BR} on-error={}
@@ -14221,5 +14220,11 @@
 :do { add address=2804:9bbc::/32 list=BR} on-error={}
 :do { add address=2804:9bc0::/32 list=BR} on-error={}
 :do { add address=2804:9bc4::/32 list=BR} on-error={}
+:do { add address=2804:9bc8::/32 list=BR} on-error={}
+:do { add address=2804:9bcc::/32 list=BR} on-error={}
+:do { add address=2804:9bd0::/32 list=BR} on-error={}
+:do { add address=2804:9bd4::/32 list=BR} on-error={}
+:do { add address=2804:9bd8::/32 list=BR} on-error={}
+:do { add address=2804:9bdc::/32 list=BR} on-error={}
 :do { add address=2a00:aee0::/29 list=BR} on-error={}
 :do { add address=2a06:b700::/29 list=BR} on-error={}

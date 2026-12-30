@@ -543,7 +543,6 @@ add se_ipv4 91.208.188.0/24 -exist
 add se_ipv4 91.208.221.0/24 -exist
 add se_ipv4 91.209.0.0/24 -exist
 add se_ipv4 91.209.29.0/24 -exist
-add se_ipv4 91.209.227.0/24 -exist
 add se_ipv4 91.209.232.0/24 -exist
 add se_ipv4 91.209.240.0/24 -exist
 add se_ipv4 91.210.42.0/24 -exist

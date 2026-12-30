@@ -2215,6 +2215,7 @@ add list="ca_ipv4" address=151.123.184.0/23
 add list="ca_ipv4" address=151.237.11.0/24
 add list="ca_ipv4" address=151.237.12.0/22
 add list="ca_ipv4" address=151.237.95.0/24
+add list="ca_ipv4" address=152.174.0.0/16
 add list="ca_ipv4" address=153.43.0.0/16
 add list="ca_ipv4" address=153.52.0.0/18
 add list="ca_ipv4" address=153.68.0.0/16
@@ -6424,6 +6425,7 @@ add list="ca_ipv4" address=216.238.60.0/22
 add list="ca_ipv4" address=216.238.224.0/20
 add list="ca_ipv4" address=216.239.64.0/19
 add list="ca_ipv4" address=216.240.0.0/20
+add list="ca_ipv4" address=216.240.96.0/21
 add list="ca_ipv4" address=216.240.224.0/20
 add list="ca_ipv4" address=216.241.112.0/20
 add list="ca_ipv4" address=216.241.224.0/20

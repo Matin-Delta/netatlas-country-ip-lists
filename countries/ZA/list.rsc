@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/za
 # Data: https://netatlas.negincloud.com/json_lists/za.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1597 | IPv6 prefixes: 544
+# IPv4 prefixes: 1598 | IPv6 prefixes: 544
 /ip firewall address-list remove [/ip firewall address-list find list=ZA]
 /ip firewall address-list
 :do { add address=2.59.96.0/22 list=ZA} on-error={}
@@ -322,6 +322,7 @@
 :do { add address=102.200.4.0/22 list=ZA} on-error={}
 :do { add address=102.200.20.0/22 list=ZA} on-error={}
 :do { add address=102.200.24.0/22 list=ZA} on-error={}
+:do { add address=102.200.56.0/22 list=ZA} on-error={}
 :do { add address=102.200.84.0/22 list=ZA} on-error={}
 :do { add address=102.200.96.0/22 list=ZA} on-error={}
 :do { add address=102.200.104.0/22 list=ZA} on-error={}

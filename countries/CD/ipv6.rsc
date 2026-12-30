@@ -8,6 +8,7 @@ add list="cd_ipv6" address=2c0f:8a0::/32
 add list="cd_ipv6" address=2c0f:e00::/28
 add list="cd_ipv6" address=2c0f:fc0::/32
 add list="cd_ipv6" address=2c0f:19c0::/32
+add list="cd_ipv6" address=2c0f:21a0::/32
 add list="cd_ipv6" address=2c0f:4400::/32
 add list="cd_ipv6" address=2c0f:5bc0::/32
 add list="cd_ipv6" address=2c0f:60c0::/32

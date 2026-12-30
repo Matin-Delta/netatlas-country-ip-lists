@@ -34,6 +34,7 @@ add tz_ipv4 102.69.164.0/22 -exist
 add tz_ipv4 102.165.191.0/24 -exist
 add tz_ipv4 102.177.80.0/21 -exist
 add tz_ipv4 102.200.0.0/22 -exist
+add tz_ipv4 102.200.68.0/22 -exist
 add tz_ipv4 102.200.171.0/24 -exist
 add tz_ipv4 102.200.208.0/22 -exist
 add tz_ipv4 102.201.171.0/24 -exist

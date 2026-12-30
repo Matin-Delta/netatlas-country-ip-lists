@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/nl
 # Data: https://netatlas.negincloud.com/json_lists/nl.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 5793 | IPv6 prefixes: 1950
+# IPv4 prefixes: 5794 | IPv6 prefixes: 1950
 /ip firewall address-list remove [/ip firewall address-list find list=NL]
 /ip firewall address-list
 :do { add address=2.16.0.0/13 list=NL} on-error={}
@@ -3160,7 +3160,8 @@
 :do { add address=185.82.140.0/22 list=NL} on-error={}
 :do { add address=185.82.152.0/23 list=NL} on-error={}
 :do { add address=185.82.155.0/24 list=NL} on-error={}
-:do { add address=185.82.184.0/21 list=NL} on-error={}
+:do { add address=185.82.186.0/23 list=NL} on-error={}
+:do { add address=185.82.188.0/22 list=NL} on-error={}
 :do { add address=185.82.192.0/22 list=NL} on-error={}
 :do { add address=185.82.201.0/24 list=NL} on-error={}
 :do { add address=185.82.203.0/24 list=NL} on-error={}

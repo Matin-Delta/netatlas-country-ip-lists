@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ye
 # Data: https://netatlas.negincloud.com/json_lists/ye.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 29 | IPv6 prefixes: 6
+# IPv4 prefixes: 29 | IPv6 prefixes: 7
 /ip firewall address-list remove [/ip firewall address-list find list=YE]
 /ip firewall address-list
 :do { add address=5.100.160.0/21 list=YE} on-error={}
@@ -42,3 +42,4 @@
 :do { add address=2a05:7a40::/29 list=YE} on-error={}
 :do { add address=2a05:7d80::/29 list=YE} on-error={}
 :do { add address=2a07:fd40::/29 list=YE} on-error={}
+:do { add address=2a14:f080::/29 list=YE} on-error={}

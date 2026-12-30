@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/il
 # Data: https://netatlas.negincloud.com/json_lists/il.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 782 | IPv6 prefixes: 161
+# IPv4 prefixes: 784 | IPv6 prefixes: 161
 /ip firewall address-list remove [/ip firewall address-list find list=IL]
 /ip firewall address-list
 :do { add address=2.52.0.0/14 list=IL} on-error={}
@@ -112,6 +112,7 @@
 :do { add address=80.70.128.0/20 list=IL} on-error={}
 :do { add address=80.74.96.0/19 list=IL} on-error={}
 :do { add address=80.178.0.0/15 list=IL} on-error={}
+:do { add address=80.224.152.0/22 list=IL} on-error={}
 :do { add address=80.230.0.0/16 list=IL} on-error={}
 :do { add address=80.240.98.0/23 list=IL} on-error={}
 :do { add address=80.240.116.0/22 list=IL} on-error={}
@@ -714,6 +715,7 @@
 :do { add address=195.246.196.0/24 list=IL} on-error={}
 :do { add address=195.250.33.0/24 list=IL} on-error={}
 :do { add address=198.49.162.0/24 list=IL} on-error={}
+:do { add address=198.91.34.0/24 list=IL} on-error={}
 :do { add address=198.99.230.0/24 list=IL} on-error={}
 :do { add address=198.202.22.0/24 list=IL} on-error={}
 :do { add address=199.101.112.0/22 list=IL} on-error={}

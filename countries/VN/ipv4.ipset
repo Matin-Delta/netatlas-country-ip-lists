@@ -1,6 +1,7 @@
 # NetAtlas VN ipv4 | https://netatlas.negincloud.com/downloads/vn
 create vn_ipv4 hash:net family inet hashsize 1024 maxelem 262144 -exist
 add vn_ipv4 1.52.0.0/14 -exist
+add vn_ipv4 2.152.112.0/20 -exist
 add vn_ipv4 14.0.16.0/20 -exist
 add vn_ipv4 14.160.0.0/11 -exist
 add vn_ipv4 14.224.0.0/11 -exist
@@ -1004,7 +1005,6 @@ add vn_ipv4 160.30.200.0/23 -exist
 add vn_ipv4 160.30.204.0/23 -exist
 add vn_ipv4 160.30.252.0/22 -exist
 add vn_ipv4 160.187.0.0/22 -exist
-add vn_ipv4 160.187.10.0/23 -exist
 add vn_ipv4 160.187.38.0/23 -exist
 add vn_ipv4 160.187.58.0/23 -exist
 add vn_ipv4 160.187.74.0/23 -exist
@@ -1012,7 +1012,6 @@ add vn_ipv4 160.187.84.0/23 -exist
 add vn_ipv4 160.187.88.0/22 -exist
 add vn_ipv4 160.187.94.0/24 -exist
 add vn_ipv4 160.187.104.0/23 -exist
-add vn_ipv4 160.187.114.0/23 -exist
 add vn_ipv4 160.187.120.0/22 -exist
 add vn_ipv4 160.187.146.0/23 -exist
 add vn_ipv4 160.187.148.0/23 -exist

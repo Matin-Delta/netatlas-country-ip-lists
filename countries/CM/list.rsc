@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cm
 # Data: https://netatlas.negincloud.com/json_lists/cm.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 58 | IPv6 prefixes: 22
+# IPv4 prefixes: 59 | IPv6 prefixes: 22
 /ip firewall address-list remove [/ip firewall address-list find list=CM]
 /ip firewall address-list
 :do { add address=41.77.80.0/21 list=CM} on-error={}
@@ -28,6 +28,7 @@
 :do { add address=41.223.28.0/22 list=CM} on-error={}
 :do { add address=102.132.16.0/20 list=CM} on-error={}
 :do { add address=102.135.189.0/24 list=CM} on-error={}
+:do { add address=102.200.62.0/23 list=CM} on-error={}
 :do { add address=102.201.29.0/24 list=CM} on-error={}
 :do { add address=102.203.180.0/22 list=CM} on-error={}
 :do { add address=102.204.240.0/22 list=CM} on-error={}

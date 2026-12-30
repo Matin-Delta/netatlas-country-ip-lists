@@ -700,7 +700,6 @@ add list="se_ipv6" address=2a09:2a40::/29
 add list="se_ipv6" address=2a09:3000::/32
 add list="se_ipv6" address=2a09:3b40::/29
 add list="se_ipv6" address=2a09:4940::/29
-add list="se_ipv6" address=2a09:6000::/29
 add list="se_ipv6" address=2a09:9680::/29
 add list="se_ipv6" address=2a09:bec0::/32
 add list="se_ipv6" address=2a09:c980::/32

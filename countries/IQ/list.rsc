@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/iq
 # Data: https://netatlas.negincloud.com/json_lists/iq.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 288 | IPv6 prefixes: 121
+# IPv4 prefixes: 289 | IPv6 prefixes: 120
 /ip firewall address-list remove [/ip firewall address-list find list=IQ]
 /ip firewall address-list
 :do { add address=5.1.104.0/21 list=IQ} on-error={}
@@ -111,6 +111,7 @@
 :do { add address=150.251.112.0/22 list=IQ} on-error={}
 :do { add address=150.251.176.0/20 list=IQ} on-error={}
 :do { add address=151.236.160.0/19 list=IQ} on-error={}
+:do { add address=152.89.40.0/22 list=IQ} on-error={}
 :do { add address=159.255.160.0/21 list=IQ} on-error={}
 :do { add address=164.138.232.0/21 list=IQ} on-error={}
 :do { add address=167.160.5.0/24 list=IQ} on-error={}
@@ -369,7 +370,6 @@
 :do { add address=2a0c:58c0::/29 list=IQ} on-error={}
 :do { add address=2a0c:64c0::/29 list=IQ} on-error={}
 :do { add address=2a0c:d600::/29 list=IQ} on-error={}
-:do { add address=2a0c:df00::/29 list=IQ} on-error={}
 :do { add address=2a0d:1040::/29 list=IQ} on-error={}
 :do { add address=2a0d:3440::/29 list=IQ} on-error={}
 :do { add address=2a0d:4f00::/29 list=IQ} on-error={}

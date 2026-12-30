@@ -5293,7 +5293,8 @@ add list="in_ipv4" address=103.252.192.0/23
 add list="in_ipv4" address=103.252.212.0/22
 add list="in_ipv4" address=103.252.216.0/21
 add list="in_ipv4" address=103.252.236.0/22
-add list="in_ipv4" address=103.252.240.0/22
+add list="in_ipv4" address=103.252.240.0/23
+add list="in_ipv4" address=103.252.242.0/24
 add list="in_ipv4" address=103.252.245.0/24
 add list="in_ipv4" address=103.253.28.0/22
 add list="in_ipv4" address=103.253.32.0/22
@@ -5713,6 +5714,7 @@ add list="in_ipv4" address=141.229.214.0/23
 add list="in_ipv4" address=141.229.224.0/23
 add list="in_ipv4" address=141.229.238.0/23
 add list="in_ipv4" address=141.229.240.0/23
+add list="in_ipv4" address=141.229.252.0/23
 add list="in_ipv4" address=142.79.224.0/19
 add list="in_ipv4" address=144.16.0.0/16
 add list="in_ipv4" address=144.36.70.0/23

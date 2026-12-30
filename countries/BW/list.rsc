@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/bw
 # Data: https://netatlas.negincloud.com/json_lists/bw.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 57 | IPv6 prefixes: 23
+# IPv4 prefixes: 58 | IPv6 prefixes: 23
 /ip firewall address-list remove [/ip firewall address-list find list=BW]
 /ip firewall address-list
 :do { add address=41.74.48.0/20 list=BW} on-error={}
@@ -25,6 +25,7 @@
 :do { add address=102.134.160.0/20 list=BW} on-error={}
 :do { add address=102.141.112.0/21 list=BW} on-error={}
 :do { add address=102.165.128.0/19 list=BW} on-error={}
+:do { add address=102.200.44.0/22 list=BW} on-error={}
 :do { add address=102.200.144.0/22 list=BW} on-error={}
 :do { add address=102.201.232.0/22 list=BW} on-error={}
 :do { add address=102.202.66.0/23 list=BW} on-error={}

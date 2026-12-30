@@ -73,6 +73,7 @@ add list="ie_ipv6" address=2a01:b1a0::/32
 add list="ie_ipv6" address=2a01:b340::/29
 add list="ie_ipv6" address=2a01:b740::/29
 add list="ie_ipv6" address=2a01:bc00::/29
+add list="ie_ipv6" address=2a01:e7c0::/29
 add list="ie_ipv6" address=2a02:198::/32
 add list="ie_ipv6" address=2a02:220::/32
 add list="ie_ipv6" address=2a02:278::/32

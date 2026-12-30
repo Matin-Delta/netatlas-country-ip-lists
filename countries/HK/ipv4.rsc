@@ -1178,7 +1178,6 @@ add list="hk_ipv4" address=103.141.224.0/23
 add list="hk_ipv4" address=103.141.236.0/23
 add list="hk_ipv4" address=103.142.8.0/23
 add list="hk_ipv4" address=103.142.36.0/23
-add list="hk_ipv4" address=103.142.46.0/23
 add list="hk_ipv4" address=103.142.84.0/22
 add list="hk_ipv4" address=103.142.100.0/23
 add list="hk_ipv4" address=103.142.130.0/23

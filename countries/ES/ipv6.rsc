@@ -307,7 +307,6 @@ add list="es_ipv6" address=2a03:d3c0::/29
 add list="es_ipv6" address=2a03:de40::/32
 add list="es_ipv6" address=2a03:e3c0::/29
 add list="es_ipv6" address=2a03:e4c0::/29
-add list="es_ipv6" address=2a03:e900::/32
 add list="es_ipv6" address=2a03:ea80::/32
 add list="es_ipv6" address=2a03:f6c0::/32
 add list="es_ipv6" address=2a04:300::/29

@@ -650,7 +650,6 @@ add jp_ipv6 240d::/27 -exist
 add jp_ipv6 240f::/23 -exist
 add jp_ipv6 2602:f29d::/40 -exist
 add jp_ipv6 2602:f614::/40 -exist
-add jp_ipv6 2602:f688::/32 -exist
 add jp_ipv6 2602:f75d::/36 -exist
 add jp_ipv6 2602:f780::/36 -exist
 add jp_ipv6 2602:f796::/40 -exist

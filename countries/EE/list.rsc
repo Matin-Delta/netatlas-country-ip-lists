@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ee
 # Data: https://netatlas.negincloud.com/json_lists/ee.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 478 | IPv6 prefixes: 168
+# IPv4 prefixes: 478 | IPv6 prefixes: 169
 /ip firewall address-list remove [/ip firewall address-list find list=EE]
 /ip firewall address-list
 :do { add address=2.57.220.0/22 list=EE} on-error={}
@@ -502,6 +502,7 @@
 :do { add address=2001:67c:2098::/48 list=EE} on-error={}
 :do { add address=2001:67c:23d4::/48 list=EE} on-error={}
 :do { add address=2001:67c:2618::/48 list=EE} on-error={}
+:do { add address=2001:67c:2c1c::/48 list=EE} on-error={}
 :do { add address=2001:7d0::/32 list=EE} on-error={}
 :do { add address=2001:7f8:15::/48 list=EE} on-error={}
 :do { add address=2001:7f8:50::/48 list=EE} on-error={}

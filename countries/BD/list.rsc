@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/bd
 # Data: https://netatlas.negincloud.com/json_lists/bd.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 2190 | IPv6 prefixes: 1691
+# IPv4 prefixes: 2189 | IPv6 prefixes: 1688
 /ip firewall address-list remove [/ip firewall address-list find list=BD]
 /ip firewall address-list
 :do { add address=14.1.100.0/22 list=BD} on-error={}
@@ -224,7 +224,6 @@
 :do { add address=103.23.95.0/24 list=BD} on-error={}
 :do { add address=103.23.204.0/22 list=BD} on-error={}
 :do { add address=103.23.254.0/23 list=BD} on-error={}
-:do { add address=103.24.16.0/23 list=BD} on-error={}
 :do { add address=103.24.68.0/23 list=BD} on-error={}
 :do { add address=103.24.78.0/23 list=BD} on-error={}
 :do { add address=103.24.88.0/23 list=BD} on-error={}
@@ -872,7 +871,6 @@
 :do { add address=103.142.142.0/23 list=BD} on-error={}
 :do { add address=103.142.170.0/23 list=BD} on-error={}
 :do { add address=103.142.184.0/23 list=BD} on-error={}
-:do { add address=103.142.192.0/23 list=BD} on-error={}
 :do { add address=103.143.0.0/23 list=BD} on-error={}
 :do { add address=103.143.34.0/23 list=BD} on-error={}
 :do { add address=103.143.42.0/23 list=BD} on-error={}
@@ -1378,7 +1376,6 @@
 :do { add address=103.189.162.0/23 list=BD} on-error={}
 :do { add address=103.189.176.0/23 list=BD} on-error={}
 :do { add address=103.189.218.0/23 list=BD} on-error={}
-:do { add address=103.189.226.0/23 list=BD} on-error={}
 :do { add address=103.189.236.0/23 list=BD} on-error={}
 :do { add address=103.189.242.0/23 list=BD} on-error={}
 :do { add address=103.189.246.0/23 list=BD} on-error={}
@@ -1725,6 +1722,7 @@
 :do { add address=141.229.210.0/23 list=BD} on-error={}
 :do { add address=141.229.228.0/22 list=BD} on-error={}
 :do { add address=141.229.234.0/23 list=BD} on-error={}
+:do { add address=141.229.250.0/23 list=BD} on-error={}
 :do { add address=144.48.84.0/22 list=BD} on-error={}
 :do { add address=144.48.96.0/22 list=BD} on-error={}
 :do { add address=144.48.108.0/22 list=BD} on-error={}
@@ -2021,6 +2019,7 @@
 :do { add address=165.101.132.0/23 list=BD} on-error={}
 :do { add address=165.101.151.0/24 list=BD} on-error={}
 :do { add address=165.101.168.0/23 list=BD} on-error={}
+:do { add address=165.101.176.0/23 list=BD} on-error={}
 :do { add address=165.101.188.0/23 list=BD} on-error={}
 :do { add address=165.101.214.0/23 list=BD} on-error={}
 :do { add address=165.101.216.0/23 list=BD} on-error={}
@@ -2339,7 +2338,6 @@
 :do { add address=2001:df0:d5c0::/48 list=BD} on-error={}
 :do { add address=2001:df0:da80::/48 list=BD} on-error={}
 :do { add address=2001:df0:db40::/48 list=BD} on-error={}
-:do { add address=2001:df0:dcc0::/48 list=BD} on-error={}
 :do { add address=2001:df0:ddc0::/48 list=BD} on-error={}
 :do { add address=2001:df0:dec0::/48 list=BD} on-error={}
 :do { add address=2001:df0:dfc0::/48 list=BD} on-error={}
@@ -2404,7 +2402,6 @@
 :do { add address=2001:df1:4dc0::/48 list=BD} on-error={}
 :do { add address=2001:df1:4e80::/48 list=BD} on-error={}
 :do { add address=2001:df1:4f40::/48 list=BD} on-error={}
-:do { add address=2001:df1:5380::/48 list=BD} on-error={}
 :do { add address=2001:df1:53c0::/48 list=BD} on-error={}
 :do { add address=2001:df1:55c0::/48 list=BD} on-error={}
 :do { add address=2001:df1:5800::/48 list=BD} on-error={}
@@ -2420,7 +2417,6 @@
 :do { add address=2001:df1:6b00::/48 list=BD} on-error={}
 :do { add address=2001:df1:6b40::/48 list=BD} on-error={}
 :do { add address=2001:df1:6d40::/48 list=BD} on-error={}
-:do { add address=2001:df1:6e40::/48 list=BD} on-error={}
 :do { add address=2001:df1:6f40::/48 list=BD} on-error={}
 :do { add address=2001:df1:74c0::/48 list=BD} on-error={}
 :do { add address=2001:df1:7680::/48 list=BD} on-error={}
@@ -2778,7 +2774,6 @@
 :do { add address=2001:df4:a580::/48 list=BD} on-error={}
 :do { add address=2001:df4:a6c0::/48 list=BD} on-error={}
 :do { add address=2001:df4:a7c0::/48 list=BD} on-error={}
-:do { add address=2001:df4:ab80::/48 list=BD} on-error={}
 :do { add address=2001:df4:ad40::/48 list=BD} on-error={}
 :do { add address=2001:df4:adc0::/47 list=BD} on-error={}
 :do { add address=2001:df4:afc0::/48 list=BD} on-error={}
@@ -2902,6 +2897,7 @@
 :do { add address=2001:df5:d3c0::/48 list=BD} on-error={}
 :do { add address=2001:df5:d5c0::/48 list=BD} on-error={}
 :do { add address=2001:df5:d840::/48 list=BD} on-error={}
+:do { add address=2001:df5:d940::/48 list=BD} on-error={}
 :do { add address=2001:df5:db40::/48 list=BD} on-error={}
 :do { add address=2001:df5:dec0::/48 list=BD} on-error={}
 :do { add address=2001:df5:e2c0::/48 list=BD} on-error={}
@@ -3375,7 +3371,6 @@
 :do { add address=2401:a220::/32 list=BD} on-error={}
 :do { add address=2401:a2c0::/32 list=BD} on-error={}
 :do { add address=2401:a5a0::/32 list=BD} on-error={}
-:do { add address=2401:a840::/32 list=BD} on-error={}
 :do { add address=2401:aac0::/32 list=BD} on-error={}
 :do { add address=2401:abe0::/32 list=BD} on-error={}
 :do { add address=2401:aec0::/32 list=BD} on-error={}
@@ -3519,6 +3514,7 @@
 :do { add address=2402:87a0::/32 list=BD} on-error={}
 :do { add address=2402:88c0::/32 list=BD} on-error={}
 :do { add address=2402:8aa0::/32 list=BD} on-error={}
+:do { add address=2402:8b60::/32 list=BD} on-error={}
 :do { add address=2402:9040::/32 list=BD} on-error={}
 :do { add address=2402:9140::/32 list=BD} on-error={}
 :do { add address=2402:9780::/32 list=BD} on-error={}

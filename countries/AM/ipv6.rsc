@@ -17,6 +17,7 @@ add list="am_ipv6" address=2a00:f9a0::/32
 add list="am_ipv6" address=2a01:4000::/32
 add list="am_ipv6" address=2a01:4a00::/32
 add list="am_ipv6" address=2a01:bbc0::/32
+add list="am_ipv6" address=2a01:ecc0::/29
 add list="am_ipv6" address=2a02:29f8::/32
 add list="am_ipv6" address=2a02:2a50::/29
 add list="am_ipv6" address=2a02:5960::/32
@@ -49,7 +50,6 @@ add list="am_ipv6" address=2a0f:b000::/29
 add list="am_ipv6" address=2a11:6fc0::/29
 add list="am_ipv6" address=2a12:3280::/32
 add list="am_ipv6" address=2a12:5940::/29
-add list="am_ipv6" address=2a12:9780::/29
 add list="am_ipv6" address=2a13:1ec0::/32
 add list="am_ipv6" address=2a13:3600::/29
 add list="am_ipv6" address=2a13:3a00::/29

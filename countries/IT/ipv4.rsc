@@ -582,7 +582,8 @@ add list="it_ipv4" address=80.173.140.0/22
 add list="it_ipv4" address=80.173.152.0/21
 add list="it_ipv4" address=80.173.172.0/23
 add list="it_ipv4" address=80.173.224.0/22
-add list="it_ipv4" address=80.180.0.0/14
+add list="it_ipv4" address=80.180.0.0/15
+add list="it_ipv4" address=80.183.0.0/16
 add list="it_ipv4" address=80.204.0.0/14
 add list="it_ipv4" address=80.208.248.0/22
 add list="it_ipv4" address=80.210.96.0/19

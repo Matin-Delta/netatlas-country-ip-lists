@@ -43,6 +43,7 @@ add list="kg_ipv4" address=95.215.244.0/22
 add list="kg_ipv4" address=109.71.224.0/21
 add list="kg_ipv4" address=109.201.160.0/19
 add list="kg_ipv4" address=131.222.133.0/24
+add list="kg_ipv4" address=131.222.246.0/23
 add list="kg_ipv4" address=139.28.28.0/22
 add list="kg_ipv4" address=141.133.155.0/24
 add list="kg_ipv4" address=146.19.220.0/24

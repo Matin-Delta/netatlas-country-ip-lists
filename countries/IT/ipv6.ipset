@@ -1004,7 +1004,6 @@ add it_ipv6 2a12:e6c0::/29 -exist
 add it_ipv6 2a12:eec0::/29 -exist
 add it_ipv6 2a12:f780::/32 -exist
 add it_ipv6 2a12:ff80::/29 -exist
-add it_ipv6 2a13:940::/29 -exist
 add it_ipv6 2a13:f00::/29 -exist
 add it_ipv6 2a13:1280::/29 -exist
 add it_ipv6 2a13:1580::/29 -exist

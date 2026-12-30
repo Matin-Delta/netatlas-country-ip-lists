@@ -6,3 +6,4 @@ add ye_ipv6 2a05:3380::/29 -exist
 add ye_ipv6 2a05:7a40::/29 -exist
 add ye_ipv6 2a05:7d80::/29 -exist
 add ye_ipv6 2a07:fd40::/29 -exist
+add ye_ipv6 2a14:f080::/29 -exist

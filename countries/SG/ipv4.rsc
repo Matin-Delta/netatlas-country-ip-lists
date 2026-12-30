@@ -308,7 +308,6 @@ add list="sg_ipv4" address=103.11.150.0/23
 add list="sg_ipv4" address=103.11.188.0/22
 add list="sg_ipv4" address=103.11.200.0/22
 add list="sg_ipv4" address=103.12.2.0/24
-add list="sg_ipv4" address=103.12.182.0/23
 add list="sg_ipv4" address=103.13.128.0/22
 add list="sg_ipv4" address=103.13.172.0/22
 add list="sg_ipv4" address=103.14.32.0/22
@@ -427,7 +426,6 @@ add list="sg_ipv4" address=103.75.151.0/24
 add list="sg_ipv4" address=103.75.175.0/24
 add list="sg_ipv4" address=103.75.216.0/22
 add list="sg_ipv4" address=103.76.30.0/24
-add list="sg_ipv4" address=103.76.36.0/22
 add list="sg_ipv4" address=103.77.130.0/23
 add list="sg_ipv4" address=103.77.140.0/22
 add list="sg_ipv4" address=103.77.200.0/24
@@ -839,7 +837,6 @@ add list="sg_ipv4" address=116.89.0.0/17
 add list="sg_ipv4" address=116.193.0.0/21
 add list="sg_ipv4" address=116.197.192.0/18
 add list="sg_ipv4" address=116.206.24.0/22
-add list="sg_ipv4" address=116.206.76.0/22
 add list="sg_ipv4" address=116.206.148.0/24
 add list="sg_ipv4" address=116.206.150.0/24
 add list="sg_ipv4" address=116.206.204.0/22
@@ -1717,6 +1714,7 @@ add list="sg_ipv4" address=212.103.62.0/24
 add list="sg_ipv4" address=212.108.122.0/24
 add list="sg_ipv4" address=213.177.170.0/24
 add list="sg_ipv4" address=213.250.128.0/18
+add list="sg_ipv4" address=216.7.64.0/20
 add list="sg_ipv4" address=216.19.0.0/18
 add list="sg_ipv4" address=216.163.184.0/22
 add list="sg_ipv4" address=216.200.188.0/22

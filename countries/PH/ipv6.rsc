@@ -363,7 +363,6 @@ add list="ph_ipv6" address=2407:6cc0::/32
 add list="ph_ipv6" address=2407:8bc0::/32
 add list="ph_ipv6" address=2407:9800::/29
 add list="ph_ipv6" address=2407:abc0::/32
-add list="ph_ipv6" address=2407:ae40::/32
 add list="ph_ipv6" address=2407:b140::/32
 add list="ph_ipv6" address=2407:b640::/32
 add list="ph_ipv6" address=2407:bcc0::/32

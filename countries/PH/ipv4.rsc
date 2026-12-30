@@ -303,7 +303,6 @@ add list="ph_ipv4" address=103.162.127.0/24
 add list="ph_ipv4" address=103.163.120.0/23
 add list="ph_ipv4" address=103.163.142.0/23
 add list="ph_ipv4" address=103.164.146.0/23
-add list="ph_ipv4" address=103.166.31.0/24
 add list="ph_ipv4" address=103.166.168.0/23
 add list="ph_ipv4" address=103.166.248.0/23
 add list="ph_ipv4" address=103.167.66.0/24
@@ -315,7 +314,6 @@ add list="ph_ipv4" address=103.168.38.0/23
 add list="ph_ipv4" address=103.168.152.0/24
 add list="ph_ipv4" address=103.169.68.0/23
 add list="ph_ipv4" address=103.170.18.0/23
-add list="ph_ipv4" address=103.170.63.0/24
 add list="ph_ipv4" address=103.170.126.0/24
 add list="ph_ipv4" address=103.170.128.0/23
 add list="ph_ipv4" address=103.171.20.0/23

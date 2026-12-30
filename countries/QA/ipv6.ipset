@@ -4,6 +4,7 @@ add qa_ipv6 2001:678:ed8::/48 -exist
 add qa_ipv6 2001:7f8:ed::/48 -exist
 add qa_ipv6 2001:7f8:162::/47 -exist
 add qa_ipv6 2001:1a10::/29 -exist
+add qa_ipv6 2001:3680::/32 -exist
 add qa_ipv6 2a00:7be0::/32 -exist
 add qa_ipv6 2a00:f0e0::/32 -exist
 add qa_ipv6 2a02:4440::/32 -exist

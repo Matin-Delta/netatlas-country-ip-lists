@@ -651,7 +651,6 @@ add list="jp_ipv6" address=240d::/27
 add list="jp_ipv6" address=240f::/23
 add list="jp_ipv6" address=2602:f29d::/40
 add list="jp_ipv6" address=2602:f614::/40
-add list="jp_ipv6" address=2602:f688::/32
 add list="jp_ipv6" address=2602:f75d::/36
 add list="jp_ipv6" address=2602:f780::/36
 add list="jp_ipv6" address=2602:f796::/40

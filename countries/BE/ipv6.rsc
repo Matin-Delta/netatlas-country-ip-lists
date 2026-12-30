@@ -200,7 +200,6 @@ add list="be_ipv6" address=2a05:7300::/30
 add list="be_ipv6" address=2a05:8a40::/29
 add list="be_ipv6" address=2a05:9840::/29
 add list="be_ipv6" address=2a05:9b80::/29
-add list="be_ipv6" address=2a05:be00::/29
 add list="be_ipv6" address=2a05:c200::/29
 add list="be_ipv6" address=2a05:eb20::/29
 add list="be_ipv6" address=2a05:f380::/29

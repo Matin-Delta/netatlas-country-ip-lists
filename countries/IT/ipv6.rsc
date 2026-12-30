@@ -1005,7 +1005,6 @@ add list="it_ipv6" address=2a12:e6c0::/29
 add list="it_ipv6" address=2a12:eec0::/29
 add list="it_ipv6" address=2a12:f780::/32
 add list="it_ipv6" address=2a12:ff80::/29
-add list="it_ipv6" address=2a13:940::/29
 add list="it_ipv6" address=2a13:f00::/29
 add list="it_ipv6" address=2a13:1280::/29
 add list="it_ipv6" address=2a13:1580::/29

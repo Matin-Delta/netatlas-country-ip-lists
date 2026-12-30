@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/kg
 # Data: https://netatlas.negincloud.com/json_lists/kg.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 118 | IPv6 prefixes: 32
+# IPv4 prefixes: 119 | IPv6 prefixes: 32
 /ip firewall address-list remove [/ip firewall address-list find list=KG]
 /ip firewall address-list
 :do { add address=5.57.8.0/21 list=KG} on-error={}
@@ -47,6 +47,7 @@
 :do { add address=109.71.224.0/21 list=KG} on-error={}
 :do { add address=109.201.160.0/19 list=KG} on-error={}
 :do { add address=131.222.133.0/24 list=KG} on-error={}
+:do { add address=131.222.246.0/23 list=KG} on-error={}
 :do { add address=139.28.28.0/22 list=KG} on-error={}
 :do { add address=141.133.155.0/24 list=KG} on-error={}
 :do { add address=146.19.220.0/24 list=KG} on-error={}

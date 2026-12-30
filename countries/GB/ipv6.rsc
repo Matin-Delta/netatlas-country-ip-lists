@@ -665,7 +665,6 @@ add list="gb_ipv6" address=2a01:e200::/29
 add list="gb_ipv6" address=2a01:e840::/32
 add list="gb_ipv6" address=2a01:e980::/29
 add list="gb_ipv6" address=2a01:eb80::/29
-add list="gb_ipv6" address=2a01:ecc0::/29
 add list="gb_ipv6" address=2a01:ee80::/32
 add list="gb_ipv6" address=2a01:f480::/32
 add list="gb_ipv6" address=2a01:f8c0::/29

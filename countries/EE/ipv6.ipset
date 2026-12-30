@@ -17,6 +17,7 @@ add ee_ipv6 2001:67c:16cc::/48 -exist
 add ee_ipv6 2001:67c:2098::/48 -exist
 add ee_ipv6 2001:67c:23d4::/48 -exist
 add ee_ipv6 2001:67c:2618::/48 -exist
+add ee_ipv6 2001:67c:2c1c::/48 -exist
 add ee_ipv6 2001:7d0::/32 -exist
 add ee_ipv6 2001:7f8:15::/48 -exist
 add ee_ipv6 2001:7f8:50::/48 -exist

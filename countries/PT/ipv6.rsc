@@ -48,7 +48,6 @@ add list="pt_ipv6" address=2a03:9c80::/32
 add list="pt_ipv6" address=2a04:53c0::/29
 add list="pt_ipv6" address=2a04:6d80::/29
 add list="pt_ipv6" address=2a04:8940::/29
-add list="pt_ipv6" address=2a04:b040::/29
 add list="pt_ipv6" address=2a04:e040::/29
 add list="pt_ipv6" address=2a05:7540::/29
 add list="pt_ipv6" address=2a05:7800::/29
@@ -72,7 +71,6 @@ add list="pt_ipv6" address=2a0a:36c0::/29
 add list="pt_ipv6" address=2a0a:5b00::/29
 add list="pt_ipv6" address=2a0a:9000::/29
 add list="pt_ipv6" address=2a0a:e3c0::/29
-add list="pt_ipv6" address=2a0b:8400::/29
 add list="pt_ipv6" address=2a0b:94c0::/32
 add list="pt_ipv6" address=2a0b:c1c0::/29
 add list="pt_ipv6" address=2a0b:e740::/29
@@ -84,7 +82,6 @@ add list="pt_ipv6" address=2a0d:2340::/29
 add list="pt_ipv6" address=2a0d:3b80::/29
 add list="pt_ipv6" address=2a0d:7200::/29
 add list="pt_ipv6" address=2a0d:82c0::/29
-add list="pt_ipv6" address=2a0d:94c0::/29
 add list="pt_ipv6" address=2a0d:e300::/29
 add list="pt_ipv6" address=2a0d:f600::/29
 add list="pt_ipv6" address=2a0e:1f40::/29

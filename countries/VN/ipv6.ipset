@@ -249,7 +249,6 @@ add vn_ipv6 2001:df4:4640::/48 -exist
 add vn_ipv6 2001:df4:47c0::/48 -exist
 add vn_ipv6 2001:df4:4940::/48 -exist
 add vn_ipv6 2001:df4:49c0::/48 -exist
-add vn_ipv6 2001:df4:4ec0::/48 -exist
 add vn_ipv6 2001:df4:5040::/48 -exist
 add vn_ipv6 2001:df4:50c0::/48 -exist
 add vn_ipv6 2001:df4:5740::/48 -exist
@@ -780,7 +779,6 @@ add vn_ipv6 2401:9ee0::/32 -exist
 add vn_ipv6 2401:9f60::/32 -exist
 add vn_ipv6 2401:b5c0::/32 -exist
 add vn_ipv6 2401:b800::/32 -exist
-add vn_ipv6 2401:c120::/32 -exist
 add vn_ipv6 2401:c440::/32 -exist
 add vn_ipv6 2401:c660::/32 -exist
 add vn_ipv6 2401:c760::/32 -exist

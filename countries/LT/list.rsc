@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/lt
 # Data: https://netatlas.negincloud.com/json_lists/lt.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 974 | IPv6 prefixes: 357
+# IPv4 prefixes: 974 | IPv6 prefixes: 356
 /ip firewall address-list remove [/ip firewall address-list find list=LT]
 /ip firewall address-list
 :do { add address=2.24.0.0/15 list=LT} on-error={}
@@ -1131,7 +1131,6 @@
 :do { add address=2a0c:2cc0::/29 list=LT} on-error={}
 :do { add address=2a0c:34c0::/29 list=LT} on-error={}
 :do { add address=2a0c:3d40::/32 list=LT} on-error={}
-:do { add address=2a0c:4280::/32 list=LT} on-error={}
 :do { add address=2a0c:43c0::/29 list=LT} on-error={}
 :do { add address=2a0c:4e00::/29 list=LT} on-error={}
 :do { add address=2a0c:6240::/29 list=LT} on-error={}

@@ -2372,7 +2372,6 @@ add list="ch_ipv4" address=194.152.52.0/24
 add list="ch_ipv4" address=194.153.83.0/24
 add list="ch_ipv4" address=194.153.94.0/24
 add list="ch_ipv4" address=194.153.96.0/24
-add list="ch_ipv4" address=194.153.153.64/26
 add list="ch_ipv4" address=194.153.157.128/27
 add list="ch_ipv4" address=194.153.176.0/21
 add list="ch_ipv4" address=194.153.188.0/23

@@ -7,3 +7,4 @@ add list="ye_ipv6" address=2a05:3380::/29
 add list="ye_ipv6" address=2a05:7a40::/29
 add list="ye_ipv6" address=2a05:7d80::/29
 add list="ye_ipv6" address=2a07:fd40::/29
+add list="ye_ipv6" address=2a14:f080::/29

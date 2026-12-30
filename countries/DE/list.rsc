@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/de
 # Data: https://netatlas.negincloud.com/json_lists/de.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8765 | IPv6 prefixes: 3122
+# IPv4 prefixes: 8767 | IPv6 prefixes: 3122
 /ip firewall address-list remove [/ip firewall address-list find list=DE]
 /ip firewall address-list
 :do { add address=2.28.0.0/14 list=DE} on-error={}
@@ -1234,7 +1234,6 @@
 :do { add address=77.246.112.0/20 list=DE} on-error={}
 :do { add address=77.247.80.0/21 list=DE} on-error={}
 :do { add address=77.247.96.0/22 list=DE} on-error={}
-:do { add address=77.247.193.0/24 list=DE} on-error={}
 :do { add address=78.18.0.0/15 list=DE} on-error={}
 :do { add address=78.24.207.0/24 list=DE} on-error={}
 :do { add address=78.31.64.0/21 list=DE} on-error={}
@@ -1365,6 +1364,7 @@
 :do { add address=80.173.120.0/21 list=DE} on-error={}
 :do { add address=80.173.138.0/23 list=DE} on-error={}
 :do { add address=80.173.208.0/20 list=DE} on-error={}
+:do { add address=80.182.0.0/16 list=DE} on-error={}
 :do { add address=80.187.0.0/16 list=DE} on-error={}
 :do { add address=80.190.4.0/22 list=DE} on-error={}
 :do { add address=80.190.24.0/21 list=DE} on-error={}
@@ -3075,6 +3075,7 @@
 :do { add address=146.0.224.0/19 list=DE} on-error={}
 :do { add address=146.19.6.0/24 list=DE} on-error={}
 :do { add address=146.19.8.0/24 list=DE} on-error={}
+:do { add address=146.19.34.0/24 list=DE} on-error={}
 :do { add address=146.19.42.0/24 list=DE} on-error={}
 :do { add address=146.19.62.0/23 list=DE} on-error={}
 :do { add address=146.19.77.0/24 list=DE} on-error={}
@@ -4087,6 +4088,7 @@
 :do { add address=185.82.40.0/22 list=DE} on-error={}
 :do { add address=185.82.84.0/22 list=DE} on-error={}
 :do { add address=185.82.160.0/22 list=DE} on-error={}
+:do { add address=185.82.184.0/23 list=DE} on-error={}
 :do { add address=185.83.87.0/24 list=DE} on-error={}
 :do { add address=185.83.140.0/22 list=DE} on-error={}
 :do { add address=185.84.56.0/22 list=DE} on-error={}

@@ -156,7 +156,6 @@ add list="cl_ipv4" address=149.19.160.0/20
 add list="cl_ipv4" address=152.74.0.0/16
 add list="cl_ipv4" address=152.139.0.0/16
 add list="cl_ipv4" address=152.172.0.0/15
-add list="cl_ipv4" address=152.174.0.0/16
 add list="cl_ipv4" address=152.230.0.0/16
 add list="cl_ipv4" address=152.231.64.0/18
 add list="cl_ipv4" address=156.97.0.0/16

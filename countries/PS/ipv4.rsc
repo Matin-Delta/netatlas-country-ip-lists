@@ -131,7 +131,6 @@ add list="ps_ipv4" address=147.189.176.0/20
 add list="ps_ipv4" address=149.126.88.0/21
 add list="ps_ipv4" address=150.253.32.0/19
 add list="ps_ipv4" address=151.252.96.0/21
-add list="ps_ipv4" address=152.89.40.0/22
 add list="ps_ipv4" address=152.89.156.0/22
 add list="ps_ipv4" address=158.140.16.0/20
 add list="ps_ipv4" address=158.140.64.0/18

@@ -2830,6 +2830,7 @@ add cn_ipv4 103.255.200.0/22 -exist
 add cn_ipv4 103.255.208.0/23 -exist
 add cn_ipv4 103.255.212.0/22 -exist
 add cn_ipv4 103.255.228.0/22 -exist
+add cn_ipv4 104.167.16.0/24 -exist
 add cn_ipv4 106.0.0.0/24 -exist
 add cn_ipv4 106.0.2.0/23 -exist
 add cn_ipv4 106.0.4.0/22 -exist

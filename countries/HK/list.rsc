@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/hk
 # Data: https://netatlas.negincloud.com/json_lists/hk.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 3082 | IPv6 prefixes: 931
+# IPv4 prefixes: 3081 | IPv6 prefixes: 930
 /ip firewall address-list remove [/ip firewall address-list find list=HK]
 /ip firewall address-list
 :do { add address=1.36.0.0/16 list=HK} on-error={}
@@ -1182,7 +1182,6 @@
 :do { add address=103.141.236.0/23 list=HK} on-error={}
 :do { add address=103.142.8.0/23 list=HK} on-error={}
 :do { add address=103.142.36.0/23 list=HK} on-error={}
-:do { add address=103.142.46.0/23 list=HK} on-error={}
 :do { add address=103.142.84.0/22 list=HK} on-error={}
 :do { add address=103.142.100.0/23 list=HK} on-error={}
 :do { add address=103.142.130.0/23 list=HK} on-error={}
@@ -3167,7 +3166,6 @@
 :do { add address=2001:df1:2380::/48 list=HK} on-error={}
 :do { add address=2001:df1:2580::/48 list=HK} on-error={}
 :do { add address=2001:df1:29c0::/48 list=HK} on-error={}
-:do { add address=2001:df1:2f80::/48 list=HK} on-error={}
 :do { add address=2001:df1:3040::/48 list=HK} on-error={}
 :do { add address=2001:df1:3240::/48 list=HK} on-error={}
 :do { add address=2001:df1:3780::/48 list=HK} on-error={}

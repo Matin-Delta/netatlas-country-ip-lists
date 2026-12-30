@@ -19,6 +19,7 @@ add list="al_ipv6" address=2a00:a260::/32
 add list="al_ipv6" address=2a00:c160::/32
 add list="al_ipv6" address=2a01:4160::/32
 add list="al_ipv6" address=2a01:4f00::/32
+add list="al_ipv6" address=2a01:81c0::/29
 add list="al_ipv6" address=2a01:9d20::/29
 add list="al_ipv6" address=2a01:a960::/32
 add list="al_ipv6" address=2a02:dd00::/29

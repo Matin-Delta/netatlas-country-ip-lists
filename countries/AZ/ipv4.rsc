@@ -99,6 +99,7 @@ add list="az_ipv4" address=149.126.112.0/20
 add list="az_ipv4" address=149.170.148.0/24
 add list="az_ipv4" address=149.255.144.0/20
 add list="az_ipv4" address=153.56.144.0/23
+add list="az_ipv4" address=153.56.146.0/24
 add list="az_ipv4" address=158.181.32.0/20
 add list="az_ipv4" address=160.202.24.0/22
 add list="az_ipv4" address=164.40.238.0/24

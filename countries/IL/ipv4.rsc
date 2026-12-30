@@ -108,6 +108,7 @@ add list="il_ipv4" address=80.47.208.0/20
 add list="il_ipv4" address=80.70.128.0/20
 add list="il_ipv4" address=80.74.96.0/19
 add list="il_ipv4" address=80.178.0.0/15
+add list="il_ipv4" address=80.224.152.0/22
 add list="il_ipv4" address=80.230.0.0/16
 add list="il_ipv4" address=80.240.98.0/23
 add list="il_ipv4" address=80.240.116.0/22
@@ -710,6 +711,7 @@ add list="il_ipv4" address=195.245.108.0/23
 add list="il_ipv4" address=195.246.196.0/24
 add list="il_ipv4" address=195.250.33.0/24
 add list="il_ipv4" address=198.49.162.0/24
+add list="il_ipv4" address=198.91.34.0/24
 add list="il_ipv4" address=198.99.230.0/24
 add list="il_ipv4" address=198.202.22.0/24
 add list="il_ipv4" address=199.101.112.0/22

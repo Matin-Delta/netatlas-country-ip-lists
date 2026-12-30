@@ -12,6 +12,7 @@ add list="si_ipv4" address=31.43.162.0/24
 add list="si_ipv4" address=31.185.0.0/21
 add list="si_ipv4" address=37.18.224.0/20
 add list="si_ipv4" address=37.19.64.0/21
+add list="si_ipv4" address=37.209.240.0/21
 add list="si_ipv4" address=45.8.0.0/22
 add list="si_ipv4" address=45.15.44.0/22
 add list="si_ipv4" address=45.136.188.0/22
@@ -223,7 +224,7 @@ add list="si_ipv4" address=141.255.192.0/18
 add list="si_ipv4" address=145.14.4.0/22
 add list="si_ipv4" address=145.14.8.0/21
 add list="si_ipv4" address=145.14.48.0/21
-add list="si_ipv4" address=146.19.34.0/23
+add list="si_ipv4" address=146.19.35.0/24
 add list="si_ipv4" address=146.212.0.0/16
 add list="si_ipv4" address=146.247.24.0/21
 add list="si_ipv4" address=147.78.216.0/22
@@ -304,6 +305,7 @@ add list="si_ipv4" address=185.195.156.0/22
 add list="si_ipv4" address=185.205.116.0/22
 add list="si_ipv4" address=185.206.184.0/22
 add list="si_ipv4" address=185.221.56.0/22
+add list="si_ipv4" address=185.229.205.0/24
 add list="si_ipv4" address=185.234.160.0/22
 add list="si_ipv4" address=185.236.192.0/22
 add list="si_ipv4" address=185.254.121.0/24

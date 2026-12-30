@@ -21,6 +21,7 @@ add list="bw_ipv4" address=102.134.84.0/22
 add list="bw_ipv4" address=102.134.160.0/20
 add list="bw_ipv4" address=102.141.112.0/21
 add list="bw_ipv4" address=102.165.128.0/19
+add list="bw_ipv4" address=102.200.44.0/22
 add list="bw_ipv4" address=102.200.144.0/22
 add list="bw_ipv4" address=102.201.232.0/22
 add list="bw_ipv4" address=102.202.66.0/23

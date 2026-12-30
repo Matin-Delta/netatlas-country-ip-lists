@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ng
 # Data: https://netatlas.negincloud.com/json_lists/ng.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 402 | IPv6 prefixes: 135
+# IPv4 prefixes: 403 | IPv6 prefixes: 135
 /ip firewall address-list remove [/ip firewall address-list find list=NG]
 /ip firewall address-list
 :do { add address=41.57.120.0/22 list=NG} on-error={}
@@ -113,6 +113,7 @@
 :do { add address=102.165.124.0/22 list=NG} on-error={}
 :do { add address=102.165.184.0/22 list=NG} on-error={}
 :do { add address=102.176.240.0/21 list=NG} on-error={}
+:do { add address=102.200.72.0/22 list=NG} on-error={}
 :do { add address=102.200.100.0/22 list=NG} on-error={}
 :do { add address=102.200.128.0/22 list=NG} on-error={}
 :do { add address=102.200.136.0/23 list=NG} on-error={}

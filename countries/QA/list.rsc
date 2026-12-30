@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/qa
 # Data: https://netatlas.negincloud.com/json_lists/qa.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 50 | IPv6 prefixes: 22
+# IPv4 prefixes: 50 | IPv6 prefixes: 23
 /ip firewall address-list remove [/ip firewall address-list find list=QA]
 /ip firewall address-list
 :do { add address=5.180.36.0/22 list=QA} on-error={}
@@ -61,6 +61,7 @@
 :do { add address=2001:7f8:ed::/48 list=QA} on-error={}
 :do { add address=2001:7f8:162::/47 list=QA} on-error={}
 :do { add address=2001:1a10::/29 list=QA} on-error={}
+:do { add address=2001:3680::/32 list=QA} on-error={}
 :do { add address=2a00:7be0::/32 list=QA} on-error={}
 :do { add address=2a00:f0e0::/32 list=QA} on-error={}
 :do { add address=2a02:4440::/32 list=QA} on-error={}

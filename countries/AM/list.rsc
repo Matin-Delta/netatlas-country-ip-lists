@@ -226,6 +226,7 @@
 :do { add address=2a01:4000::/32 list=AM} on-error={}
 :do { add address=2a01:4a00::/32 list=AM} on-error={}
 :do { add address=2a01:bbc0::/32 list=AM} on-error={}
+:do { add address=2a01:ecc0::/29 list=AM} on-error={}
 :do { add address=2a02:29f8::/32 list=AM} on-error={}
 :do { add address=2a02:2a50::/29 list=AM} on-error={}
 :do { add address=2a02:5960::/32 list=AM} on-error={}
@@ -258,7 +259,6 @@
 :do { add address=2a11:6fc0::/29 list=AM} on-error={}
 :do { add address=2a12:3280::/32 list=AM} on-error={}
 :do { add address=2a12:5940::/29 list=AM} on-error={}
-:do { add address=2a12:9780::/29 list=AM} on-error={}
 :do { add address=2a13:1ec0::/32 list=AM} on-error={}
 :do { add address=2a13:3600::/29 list=AM} on-error={}
 :do { add address=2a13:3a00::/29 list=AM} on-error={}

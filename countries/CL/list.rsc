@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cl
 # Data: https://netatlas.negincloud.com/json_lists/cl.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 636 | IPv6 prefixes: 339
+# IPv4 prefixes: 635 | IPv6 prefixes: 339
 /ip firewall address-list remove [/ip firewall address-list find list=CL]
 /ip firewall address-list
 :do { add address=2.152.77.0/24 list=CL} on-error={}
@@ -160,7 +160,6 @@
 :do { add address=152.74.0.0/16 list=CL} on-error={}
 :do { add address=152.139.0.0/16 list=CL} on-error={}
 :do { add address=152.172.0.0/15 list=CL} on-error={}
-:do { add address=152.174.0.0/16 list=CL} on-error={}
 :do { add address=152.230.0.0/16 list=CL} on-error={}
 :do { add address=152.231.64.0/18 list=CL} on-error={}
 :do { add address=156.97.0.0/16 list=CL} on-error={}

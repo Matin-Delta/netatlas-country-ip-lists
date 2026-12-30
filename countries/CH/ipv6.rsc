@@ -164,7 +164,6 @@ add list="ch_ipv6" address=2001:67c:2c20::/48
 add list="ch_ipv6" address=2001:67c:2c38::/48
 add list="ch_ipv6" address=2001:67c:2ccc::/48
 add list="ch_ipv6" address=2001:67c:2d70::/48
-add list="ch_ipv6" address=2001:67c:2d80::/48
 add list="ch_ipv6" address=2001:67c:2d8c::/48
 add list="ch_ipv6" address=2001:67c:2de8::/48
 add list="ch_ipv6" address=2001:67c:2e38::/48
@@ -573,7 +572,6 @@ add list="ch_ipv6" address=2a07:9840::/29
 add list="ch_ipv6" address=2a07:a200::/29
 add list="ch_ipv6" address=2a07:a3c0::/29
 add list="ch_ipv6" address=2a07:ad00::/29
-add list="ch_ipv6" address=2a07:b180::/29
 add list="ch_ipv6" address=2a07:b3c0::/29
 add list="ch_ipv6" address=2a07:b940::/29
 add list="ch_ipv6" address=2a07:c180::/29

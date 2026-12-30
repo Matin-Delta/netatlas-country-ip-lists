@@ -3616,6 +3616,7 @@ add id_ipv4 141.229.190.0/23 -exist
 add id_ipv4 141.229.192.0/22 -exist
 add id_ipv4 141.229.204.0/23 -exist
 add id_ipv4 141.229.212.0/23 -exist
+add id_ipv4 141.229.248.0/23 -exist
 add id_ipv4 144.48.12.0/22 -exist
 add id_ipv4 144.79.9.0/24 -exist
 add id_ipv4 144.79.17.0/24 -exist
@@ -4424,7 +4425,9 @@ add id_ipv4 192.207.36.0/24 -exist
 add id_ipv4 192.207.254.0/24 -exist
 add id_ipv4 192.232.36.0/22 -exist
 add id_ipv4 192.232.48.0/23 -exist
+add id_ipv4 192.234.58.0/24 -exist
 add id_ipv4 192.245.11.0/24 -exist
+add id_ipv4 192.245.34.0/24 -exist
 add id_ipv4 192.251.229.0/24 -exist
 add id_ipv4 198.15.16.0/24 -exist
 add id_ipv4 198.15.19.0/24 -exist

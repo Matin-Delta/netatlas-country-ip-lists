@@ -385,7 +385,6 @@ add list="at_ipv6" address=2a06:3980::/29
 add list="at_ipv6" address=2a06:3c40::/29
 add list="at_ipv6" address=2a06:3cc0::/29
 add list="at_ipv6" address=2a06:5680::/29
-add list="at_ipv6" address=2a06:5c40::/29
 add list="at_ipv6" address=2a06:6980::/29
 add list="at_ipv6" address=2a06:7040::/29
 add list="at_ipv6" address=2a06:7240::/29

@@ -458,7 +458,6 @@ add list="be_ipv4" address=185.83.136.0/22
 add list="be_ipv4" address=185.83.228.0/24
 add list="be_ipv4" address=185.84.24.0/22
 add list="be_ipv4" address=185.86.16.0/22
-add list="be_ipv4" address=185.87.4.0/22
 add list="be_ipv4" address=185.87.124.0/22
 add list="be_ipv4" address=185.88.120.0/22
 add list="be_ipv4" address=185.89.20.0/24

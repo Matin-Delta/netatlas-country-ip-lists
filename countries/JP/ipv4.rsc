@@ -37,7 +37,6 @@ add list="jp_ipv4" address=23.130.44.0/24
 add list="jp_ipv4" address=23.131.108.0/24
 add list="jp_ipv4" address=23.131.136.0/24
 add list="jp_ipv4" address=23.137.68.0/24
-add list="jp_ipv4" address=23.137.116.0/24
 add list="jp_ipv4" address=23.142.132.0/24
 add list="jp_ipv4" address=23.159.40.0/24
 add list="jp_ipv4" address=23.166.44.0/24
@@ -1667,7 +1666,6 @@ add list="jp_ipv4" address=141.178.0.0/16
 add list="jp_ipv4" address=141.229.40.0/23
 add list="jp_ipv4" address=141.229.102.0/23
 add list="jp_ipv4" address=142.91.104.0/21
-add list="jp_ipv4" address=142.249.204.0/22
 add list="jp_ipv4" address=143.90.0.0/16
 add list="jp_ipv4" address=143.94.0.0/16
 add list="jp_ipv4" address=143.125.0.0/16
@@ -2296,7 +2294,6 @@ add list="jp_ipv4" address=194.223.192.0/18
 add list="jp_ipv4" address=194.246.40.0/22
 add list="jp_ipv4" address=195.78.48.0/23
 add list="jp_ipv4" address=195.181.224.0/20
-add list="jp_ipv4" address=198.28.0.0/22
 add list="jp_ipv4" address=198.56.20.0/23
 add list="jp_ipv4" address=198.74.24.0/23
 add list="jp_ipv4" address=198.135.36.0/22

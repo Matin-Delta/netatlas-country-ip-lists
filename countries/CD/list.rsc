@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/cd
 # Data: https://netatlas.negincloud.com/json_lists/cd.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 81 | IPv6 prefixes: 23
+# IPv4 prefixes: 82 | IPv6 prefixes: 24
 /ip firewall address-list remove [/ip firewall address-list find list=CD]
 /ip firewall address-list
 :do { add address=41.77.220.0/22 list=CD} on-error={}
@@ -26,6 +26,7 @@
 :do { add address=102.68.56.0/21 list=CD} on-error={}
 :do { add address=102.68.152.0/22 list=CD} on-error={}
 :do { add address=102.135.176.0/21 list=CD} on-error={}
+:do { add address=102.200.64.0/22 list=CD} on-error={}
 :do { add address=102.201.4.0/22 list=CD} on-error={}
 :do { add address=102.202.248.0/22 list=CD} on-error={}
 :do { add address=102.203.4.0/22 list=CD} on-error={}
@@ -95,6 +96,7 @@
 :do { add address=2c0f:e00::/28 list=CD} on-error={}
 :do { add address=2c0f:fc0::/32 list=CD} on-error={}
 :do { add address=2c0f:19c0::/32 list=CD} on-error={}
+:do { add address=2c0f:21a0::/32 list=CD} on-error={}
 :do { add address=2c0f:4400::/32 list=CD} on-error={}
 :do { add address=2c0f:5bc0::/32 list=CD} on-error={}
 :do { add address=2c0f:60c0::/32 list=CD} on-error={}

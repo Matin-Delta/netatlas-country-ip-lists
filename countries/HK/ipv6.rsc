@@ -79,7 +79,6 @@ add list="hk_ipv6" address=2001:df1:1d00::/48
 add list="hk_ipv6" address=2001:df1:2380::/48
 add list="hk_ipv6" address=2001:df1:2580::/48
 add list="hk_ipv6" address=2001:df1:29c0::/48
-add list="hk_ipv6" address=2001:df1:2f80::/48
 add list="hk_ipv6" address=2001:df1:3040::/48
 add list="hk_ipv6" address=2001:df1:3240::/48
 add list="hk_ipv6" address=2001:df1:3780::/48

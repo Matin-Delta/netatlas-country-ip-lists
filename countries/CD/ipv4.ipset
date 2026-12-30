@@ -21,6 +21,7 @@ add cd_ipv4 102.67.60.0/22 -exist
 add cd_ipv4 102.68.56.0/21 -exist
 add cd_ipv4 102.68.152.0/22 -exist
 add cd_ipv4 102.135.176.0/21 -exist
+add cd_ipv4 102.200.64.0/22 -exist
 add cd_ipv4 102.201.4.0/22 -exist
 add cd_ipv4 102.202.248.0/22 -exist
 add cd_ipv4 102.203.4.0/22 -exist

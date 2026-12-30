@@ -2737,7 +2737,6 @@ add list="gb_ipv4" address=94.119.32.0/19
 add list="gb_ipv4" address=94.119.64.0/18
 add list="gb_ipv4" address=94.119.128.0/17
 add list="gb_ipv4" address=94.125.16.0/21
-add list="gb_ipv4" address=94.125.32.0/21
 add list="gb_ipv4" address=94.125.128.0/21
 add list="gb_ipv4" address=94.125.192.0/21
 add list="gb_ipv4" address=94.126.40.0/21

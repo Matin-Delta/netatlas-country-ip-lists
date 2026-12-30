@@ -36,7 +36,7 @@
         "ipv6.nft": "countries/AE/ipv6.nft",
         "ipv6.rsc": "countries/AE/ipv6.rsc"
       },
-      "ipv4": 1236,
+      "ipv4": 1235,
       "ipv6": 599,
       "name": "United Arab Emirates",
       "routeros": "countries/AE/list.rsc",
@@ -121,7 +121,7 @@
         "ipv6.rsc": "countries/AL/ipv6.rsc"
       },
       "ipv4": 237,
-      "ipv6": 102,
+      "ipv6": 103,
       "name": "Albania",
       "routeros": "countries/AL/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/al"
@@ -205,7 +205,7 @@
         "ipv6.rsc": "countries/AR/ipv6.rsc"
       },
       "ipv4": 1605,
-      "ipv6": 1164,
+      "ipv6": 1165,
       "name": "Argentina",
       "routeros": "countries/AR/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ar"
@@ -247,7 +247,7 @@
         "ipv6.rsc": "countries/AT/ipv6.rsc"
       },
       "ipv4": 1920,
-      "ipv6": 603,
+      "ipv6": 602,
       "name": "Austria",
       "routeros": "countries/AT/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/at"
@@ -330,7 +330,7 @@
         "ipv6.nft": "countries/AZ/ipv6.nft",
         "ipv6.rsc": "countries/AZ/ipv6.rsc"
       },
-      "ipv4": 188,
+      "ipv4": 189,
       "ipv6": 75,
       "name": "Azerbaijan",
       "routeros": "countries/AZ/list.rsc",
@@ -393,8 +393,8 @@
         "ipv6.nft": "countries/BD/ipv6.nft",
         "ipv6.rsc": "countries/BD/ipv6.rsc"
       },
-      "ipv4": 2190,
-      "ipv6": 1691,
+      "ipv4": 2189,
+      "ipv6": 1688,
       "name": "Bangladesh",
       "routeros": "countries/BD/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/bd"
@@ -414,8 +414,8 @@
         "ipv6.nft": "countries/BE/ipv6.nft",
         "ipv6.rsc": "countries/BE/ipv6.rsc"
       },
-      "ipv4": 933,
-      "ipv6": 329,
+      "ipv4": 932,
+      "ipv6": 328,
       "name": "Belgium",
       "routeros": "countries/BE/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/be"
@@ -646,7 +646,7 @@
         "ipv6.rsc": "countries/BR/ipv6.rsc"
       },
       "ipv4": 5237,
-      "ipv6": 8979,
+      "ipv6": 8984,
       "name": "Brazil",
       "routeros": "countries/BR/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/br"
@@ -708,7 +708,7 @@
         "ipv6.nft": "countries/BW/ipv6.nft",
         "ipv6.rsc": "countries/BW/ipv6.rsc"
       },
-      "ipv4": 57,
+      "ipv4": 58,
       "ipv6": 23,
       "name": "Botswana",
       "routeros": "countries/BW/list.rsc",
@@ -771,7 +771,7 @@
         "ipv6.nft": "countries/CA/ipv6.nft",
         "ipv6.rsc": "countries/CA/ipv6.rsc"
       },
-      "ipv4": 6450,
+      "ipv4": 6452,
       "ipv6": 1158,
       "name": "Canada",
       "routeros": "countries/CA/list.rsc",
@@ -792,8 +792,8 @@
         "ipv6.nft": "countries/CD/ipv6.nft",
         "ipv6.rsc": "countries/CD/ipv6.rsc"
       },
-      "ipv4": 81,
-      "ipv6": 23,
+      "ipv4": 82,
+      "ipv6": 24,
       "name": "Congo - Kinshasa",
       "routeros": "countries/CD/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/cd"
@@ -855,8 +855,8 @@
         "ipv6.nft": "countries/CH/ipv6.nft",
         "ipv6.rsc": "countries/CH/ipv6.rsc"
       },
-      "ipv4": 2698,
-      "ipv6": 877,
+      "ipv4": 2697,
+      "ipv6": 875,
       "name": "Switzerland",
       "routeros": "countries/CH/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ch"
@@ -918,7 +918,7 @@
         "ipv6.nft": "countries/CL/ipv6.nft",
         "ipv6.rsc": "countries/CL/ipv6.rsc"
       },
-      "ipv4": 636,
+      "ipv4": 635,
       "ipv6": 339,
       "name": "Chile",
       "routeros": "countries/CL/list.rsc",
@@ -939,7 +939,7 @@
         "ipv6.nft": "countries/CM/ipv6.nft",
         "ipv6.rsc": "countries/CM/ipv6.rsc"
       },
-      "ipv4": 58,
+      "ipv4": 59,
       "ipv6": 22,
       "name": "Cameroon",
       "routeros": "countries/CM/list.rsc",
@@ -960,8 +960,8 @@
         "ipv6.nft": "countries/CN/ipv6.nft",
         "ipv6.rsc": "countries/CN/ipv6.rsc"
       },
-      "ipv4": 5515,
-      "ipv6": 2035,
+      "ipv4": 5516,
+      "ipv6": 2034,
       "name": "China",
       "routeros": "countries/CN/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/cn"
@@ -1128,7 +1128,7 @@
         "ipv6.nft": "countries/DE/ipv6.nft",
         "ipv6.rsc": "countries/DE/ipv6.rsc"
       },
-      "ipv4": 8765,
+      "ipv4": 8767,
       "ipv6": 3122,
       "name": "Germany",
       "routeros": "countries/DE/list.rsc",
@@ -1213,7 +1213,7 @@
         "ipv6.rsc": "countries/DO/ipv6.rsc"
       },
       "ipv4": 148,
-      "ipv6": 225,
+      "ipv6": 224,
       "name": "Dominican Republic",
       "routeros": "countries/DO/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/do"
@@ -1276,7 +1276,7 @@
         "ipv6.rsc": "countries/EE/ipv6.rsc"
       },
       "ipv4": 478,
-      "ipv6": 168,
+      "ipv6": 169,
       "name": "Estonia",
       "routeros": "countries/EE/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ee"
@@ -1338,8 +1338,8 @@
         "ipv6.nft": "countries/ES/ipv6.nft",
         "ipv6.rsc": "countries/ES/ipv6.rsc"
       },
-      "ipv4": 3444,
-      "ipv6": 884,
+      "ipv4": 3441,
+      "ipv6": 883,
       "name": "Spain",
       "routeros": "countries/ES/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/es"
@@ -1548,8 +1548,8 @@
         "ipv6.nft": "countries/GB/ipv6.nft",
         "ipv6.rsc": "countries/GB/ipv6.rsc"
       },
-      "ipv4": 8288,
-      "ipv6": 2017,
+      "ipv4": 8287,
+      "ipv6": 2016,
       "name": "United Kingdom",
       "routeros": "countries/GB/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/gb"
@@ -1905,8 +1905,8 @@
         "ipv6.nft": "countries/HK/ipv6.nft",
         "ipv6.rsc": "countries/HK/ipv6.rsc"
       },
-      "ipv4": 3082,
-      "ipv6": 931,
+      "ipv4": 3081,
+      "ipv6": 930,
       "name": "Hong Kong SAR China",
       "routeros": "countries/HK/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/hk"
@@ -2010,8 +2010,8 @@
         "ipv6.nft": "countries/ID/ipv6.nft",
         "ipv6.rsc": "countries/ID/ipv6.rsc"
       },
-      "ipv4": 4893,
-      "ipv6": 2894,
+      "ipv4": 4896,
+      "ipv6": 2896,
       "name": "Indonesia",
       "routeros": "countries/ID/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/id"
@@ -2031,8 +2031,8 @@
         "ipv6.nft": "countries/IE/ipv6.nft",
         "ipv6.rsc": "countries/IE/ipv6.rsc"
       },
-      "ipv4": 724,
-      "ipv6": 214,
+      "ipv4": 723,
+      "ipv6": 215,
       "name": "Ireland",
       "routeros": "countries/IE/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ie"
@@ -2052,7 +2052,7 @@
         "ipv6.nft": "countries/IL/ipv6.nft",
         "ipv6.rsc": "countries/IL/ipv6.rsc"
       },
-      "ipv4": 782,
+      "ipv4": 784,
       "ipv6": 161,
       "name": "Israel",
       "routeros": "countries/IL/list.rsc",
@@ -2094,7 +2094,7 @@
         "ipv6.nft": "countries/IN/ipv6.nft",
         "ipv6.rsc": "countries/IN/ipv6.rsc"
       },
-      "ipv4": 7261,
+      "ipv4": 7263,
       "ipv6": 2906,
       "name": "India",
       "routeros": "countries/IN/list.rsc",
@@ -2136,8 +2136,8 @@
         "ipv6.nft": "countries/IQ/ipv6.nft",
         "ipv6.rsc": "countries/IQ/ipv6.rsc"
       },
-      "ipv4": 288,
-      "ipv6": 121,
+      "ipv4": 289,
+      "ipv6": 120,
       "name": "Iraq",
       "routeros": "countries/IQ/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/iq"
@@ -2199,8 +2199,8 @@
         "ipv6.nft": "countries/IT/ipv6.nft",
         "ipv6.rsc": "countries/IT/ipv6.rsc"
       },
-      "ipv4": 3397,
-      "ipv6": 1062,
+      "ipv4": 3398,
+      "ipv6": 1061,
       "name": "Italy",
       "routeros": "countries/IT/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/it"
@@ -2283,8 +2283,8 @@
         "ipv6.nft": "countries/JP/ipv6.nft",
         "ipv6.rsc": "countries/JP/ipv6.rsc"
       },
-      "ipv4": 3207,
-      "ipv6": 669,
+      "ipv4": 3204,
+      "ipv6": 668,
       "name": "Japan",
       "routeros": "countries/JP/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/jp"
@@ -2325,7 +2325,7 @@
         "ipv6.nft": "countries/KG/ipv6.nft",
         "ipv6.rsc": "countries/KG/ipv6.rsc"
       },
-      "ipv4": 118,
+      "ipv4": 119,
       "ipv6": 32,
       "name": "Kyrgyzstan",
       "routeros": "countries/KG/list.rsc",
@@ -2683,7 +2683,7 @@
         "ipv6.rsc": "countries/LT/ipv6.rsc"
       },
       "ipv4": 974,
-      "ipv6": 357,
+      "ipv6": 356,
       "name": "Lithuania",
       "routeros": "countries/LT/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/lt"
@@ -2829,7 +2829,7 @@
         "ipv6.nft": "countries/ME/ipv6.nft",
         "ipv6.rsc": "countries/ME/ipv6.rsc"
       },
-      "ipv4": 41,
+      "ipv4": 40,
       "ipv6": 18,
       "name": "Montenegro",
       "routeros": "countries/ME/list.rsc",
@@ -3207,8 +3207,8 @@
         "ipv6.nft": "countries/MY/ipv6.nft",
         "ipv6.rsc": "countries/MY/ipv6.rsc"
       },
-      "ipv4": 793,
-      "ipv6": 339,
+      "ipv4": 792,
+      "ipv6": 338,
       "name": "Malaysia",
       "routeros": "countries/MY/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/my"
@@ -3333,7 +3333,7 @@
         "ipv6.nft": "countries/NG/ipv6.nft",
         "ipv6.rsc": "countries/NG/ipv6.rsc"
       },
-      "ipv4": 402,
+      "ipv4": 403,
       "ipv6": 135,
       "name": "Nigeria",
       "routeros": "countries/NG/list.rsc",
@@ -3375,7 +3375,7 @@
         "ipv6.nft": "countries/NL/ipv6.nft",
         "ipv6.rsc": "countries/NL/ipv6.rsc"
       },
-      "ipv4": 5793,
+      "ipv4": 5794,
       "ipv6": 1950,
       "name": "Netherlands",
       "routeros": "countries/NL/list.rsc",
@@ -3397,7 +3397,7 @@
         "ipv6.rsc": "countries/NO/ipv6.rsc"
       },
       "ipv4": 1271,
-      "ipv6": 459,
+      "ipv6": 457,
       "name": "Norway",
       "routeros": "countries/NO/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/no"
@@ -3606,8 +3606,8 @@
         "ipv6.nft": "countries/PH/ipv6.nft",
         "ipv6.rsc": "countries/PH/ipv6.rsc"
       },
-      "ipv4": 850,
-      "ipv6": 387,
+      "ipv4": 848,
+      "ipv6": 386,
       "name": "Philippines",
       "routeros": "countries/PH/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ph"
@@ -3711,7 +3711,7 @@
         "ipv6.nft": "countries/PS/ipv6.nft",
         "ipv6.rsc": "countries/PS/ipv6.rsc"
       },
-      "ipv4": 244,
+      "ipv4": 243,
       "ipv6": 46,
       "name": "Palestinian Territories",
       "routeros": "countries/PS/list.rsc",
@@ -3732,8 +3732,8 @@
         "ipv6.nft": "countries/PT/ipv6.nft",
         "ipv6.rsc": "countries/PT/ipv6.rsc"
       },
-      "ipv4": 407,
-      "ipv6": 119,
+      "ipv4": 406,
+      "ipv6": 116,
       "name": "Portugal",
       "routeros": "countries/PT/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/pt"
@@ -3796,7 +3796,7 @@
         "ipv6.rsc": "countries/QA/ipv6.rsc"
       },
       "ipv4": 50,
-      "ipv6": 22,
+      "ipv6": 23,
       "name": "Qatar",
       "routeros": "countries/QA/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/qa"
@@ -3879,7 +3879,7 @@
         "ipv6.nft": "countries/RU/ipv6.nft",
         "ipv6.rsc": "countries/RU/ipv6.rsc"
       },
-      "ipv4": 8711,
+      "ipv4": 8709,
       "ipv6": 2159,
       "name": "Russia",
       "routeros": "countries/RU/list.rsc",
@@ -3963,7 +3963,7 @@
         "ipv6.nft": "countries/SC/ipv6.nft",
         "ipv6.rsc": "countries/SC/ipv6.rsc"
       },
-      "ipv4": 815,
+      "ipv4": 816,
       "ipv6": 727,
       "name": "Seychelles",
       "routeros": "countries/SC/list.rsc",
@@ -4005,8 +4005,8 @@
         "ipv6.nft": "countries/SE/ipv6.nft",
         "ipv6.rsc": "countries/SE/ipv6.rsc"
       },
-      "ipv4": 2064,
-      "ipv6": 866,
+      "ipv4": 2063,
+      "ipv6": 865,
       "name": "Sweden",
       "routeros": "countries/SE/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/se"
@@ -4026,7 +4026,7 @@
         "ipv6.nft": "countries/SG/ipv6.nft",
         "ipv6.rsc": "countries/SG/ipv6.rsc"
       },
-      "ipv4": 1767,
+      "ipv4": 1765,
       "ipv6": 486,
       "name": "Singapore",
       "routeros": "countries/SG/list.rsc",
@@ -4047,7 +4047,7 @@
         "ipv6.nft": "countries/SI/ipv6.nft",
         "ipv6.rsc": "countries/SI/ipv6.rsc"
       },
-      "ipv4": 538,
+      "ipv4": 540,
       "ipv6": 149,
       "name": "Slovenia",
       "routeros": "countries/SI/list.rsc",
@@ -4530,7 +4530,7 @@
         "ipv6.nft": "countries/TR/ipv6.nft",
         "ipv6.rsc": "countries/TR/ipv6.rsc"
       },
-      "ipv4": 1639,
+      "ipv4": 1643,
       "ipv6": 670,
       "name": "T\u00fcrkiye",
       "routeros": "countries/TR/list.rsc",
@@ -4614,7 +4614,7 @@
         "ipv6.nft": "countries/TZ/ipv6.nft",
         "ipv6.rsc": "countries/TZ/ipv6.rsc"
       },
-      "ipv4": 197,
+      "ipv4": 198,
       "ipv6": 81,
       "name": "Tanzania",
       "routeros": "countries/TZ/list.rsc",
@@ -4677,8 +4677,8 @@
         "ipv6.nft": "countries/US/ipv6.nft",
         "ipv6.rsc": "countries/US/ipv6.rsc"
       },
-      "ipv4": 30301,
-      "ipv6": 10845,
+      "ipv4": 30306,
+      "ipv6": 10851,
       "name": "United States",
       "routeros": "countries/US/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/us"
@@ -4845,8 +4845,8 @@
         "ipv6.nft": "countries/VN/ipv6.nft",
         "ipv6.rsc": "countries/VN/ipv6.rsc"
       },
-      "ipv4": 1275,
-      "ipv6": 963,
+      "ipv4": 1274,
+      "ipv6": 961,
       "name": "Vietnam",
       "routeros": "countries/VN/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/vn"
@@ -4930,7 +4930,7 @@
         "ipv6.rsc": "countries/YE/ipv6.rsc"
       },
       "ipv4": 29,
-      "ipv6": 6,
+      "ipv6": 7,
       "name": "Yemen",
       "routeros": "countries/YE/list.rsc",
       "source": "https://netatlas.negincloud.com/downloads/ye"
@@ -4971,7 +4971,7 @@
         "ipv6.nft": "countries/ZA/ipv6.nft",
         "ipv6.rsc": "countries/ZA/ipv6.rsc"
       },
-      "ipv4": 1597,
+      "ipv4": 1598,
       "ipv6": 544,
       "name": "South Africa",
       "routeros": "countries/ZA/list.rsc",

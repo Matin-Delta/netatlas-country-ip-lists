@@ -873,6 +873,7 @@ add list="ar_ipv6" address=2803:afc0::/32
 add list="ar_ipv6" address=2803:afe0::/32
 add list="ar_ipv6" address=2803:b010::/32
 add list="ar_ipv6" address=2803:b020::/32
+add list="ar_ipv6" address=2803:b040::/32
 add list="ar_ipv6" address=2803:b0a0::/32
 add list="ar_ipv6" address=2803:b130::/32
 add list="ar_ipv6" address=2803:b1d0::/32

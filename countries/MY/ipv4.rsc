@@ -259,7 +259,6 @@ add list="my_ipv4" address=103.96.248.0/24
 add list="my_ipv4" address=103.97.142.0/23
 add list="my_ipv4" address=103.97.152.0/24
 add list="my_ipv4" address=103.98.237.0/24
-add list="my_ipv4" address=103.100.46.0/23
 add list="my_ipv4" address=103.100.152.0/22
 add list="my_ipv4" address=103.100.200.0/24
 add list="my_ipv4" address=103.100.204.0/22

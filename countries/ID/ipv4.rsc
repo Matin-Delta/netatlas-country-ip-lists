@@ -3617,6 +3617,7 @@ add list="id_ipv4" address=141.229.190.0/23
 add list="id_ipv4" address=141.229.192.0/22
 add list="id_ipv4" address=141.229.204.0/23
 add list="id_ipv4" address=141.229.212.0/23
+add list="id_ipv4" address=141.229.248.0/23
 add list="id_ipv4" address=144.48.12.0/22
 add list="id_ipv4" address=144.79.9.0/24
 add list="id_ipv4" address=144.79.17.0/24
@@ -4425,7 +4426,9 @@ add list="id_ipv4" address=192.207.36.0/24
 add list="id_ipv4" address=192.207.254.0/24
 add list="id_ipv4" address=192.232.36.0/22
 add list="id_ipv4" address=192.232.48.0/23
+add list="id_ipv4" address=192.234.58.0/24
 add list="id_ipv4" address=192.245.11.0/24
+add list="id_ipv4" address=192.245.34.0/24
 add list="id_ipv4" address=192.251.229.0/24
 add list="id_ipv4" address=198.15.16.0/24
 add list="id_ipv4" address=198.15.19.0/24

@@ -250,7 +250,6 @@ add list="vn_ipv6" address=2001:df4:4640::/48
 add list="vn_ipv6" address=2001:df4:47c0::/48
 add list="vn_ipv6" address=2001:df4:4940::/48
 add list="vn_ipv6" address=2001:df4:49c0::/48
-add list="vn_ipv6" address=2001:df4:4ec0::/48
 add list="vn_ipv6" address=2001:df4:5040::/48
 add list="vn_ipv6" address=2001:df4:50c0::/48
 add list="vn_ipv6" address=2001:df4:5740::/48
@@ -781,7 +780,6 @@ add list="vn_ipv6" address=2401:9ee0::/32
 add list="vn_ipv6" address=2401:9f60::/32
 add list="vn_ipv6" address=2401:b5c0::/32
 add list="vn_ipv6" address=2401:b800::/32
-add list="vn_ipv6" address=2401:c120::/32
 add list="vn_ipv6" address=2401:c440::/32
 add list="vn_ipv6" address=2401:c660::/32
 add list="vn_ipv6" address=2401:c760::/32

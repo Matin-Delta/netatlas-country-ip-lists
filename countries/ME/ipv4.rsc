@@ -7,7 +7,6 @@ add list="me_ipv4" address=37.122.160.0/19
 add list="me_ipv4" address=46.33.192.0/19
 add list="me_ipv4" address=46.161.64.0/18
 add list="me_ipv4" address=62.4.32.0/19
-add list="me_ipv4" address=77.91.80.0/22
 add list="me_ipv4" address=77.222.0.0/19
 add list="me_ipv4" address=78.155.32.0/19
 add list="me_ipv4" address=79.140.144.0/20

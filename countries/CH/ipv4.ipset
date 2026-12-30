@@ -2371,7 +2371,6 @@ add ch_ipv4 194.152.52.0/24 -exist
 add ch_ipv4 194.153.83.0/24 -exist
 add ch_ipv4 194.153.94.0/24 -exist
 add ch_ipv4 194.153.96.0/24 -exist
-add ch_ipv4 194.153.153.64/26 -exist
 add ch_ipv4 194.153.157.128/27 -exist
 add ch_ipv4 194.153.176.0/21 -exist
 add ch_ipv4 194.153.188.0/23 -exist

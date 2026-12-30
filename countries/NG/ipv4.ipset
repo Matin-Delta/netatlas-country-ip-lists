@@ -108,6 +108,7 @@ add ng_ipv4 102.164.44.0/22 -exist
 add ng_ipv4 102.165.124.0/22 -exist
 add ng_ipv4 102.165.184.0/22 -exist
 add ng_ipv4 102.176.240.0/21 -exist
+add ng_ipv4 102.200.72.0/22 -exist
 add ng_ipv4 102.200.100.0/22 -exist
 add ng_ipv4 102.200.128.0/22 -exist
 add ng_ipv4 102.200.136.0/23 -exist

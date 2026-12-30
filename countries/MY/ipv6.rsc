@@ -83,7 +83,6 @@ add list="my_ipv6" address=2001:df2:f440::/48
 add list="my_ipv6" address=2001:df3::/48
 add list="my_ipv6" address=2001:df3:740::/48
 add list="my_ipv6" address=2001:df3:f00::/48
-add list="my_ipv6" address=2001:df3:2b00::/48
 add list="my_ipv6" address=2001:df3:2c00::/48
 add list="my_ipv6" address=2001:df3:5a00::/48
 add list="my_ipv6" address=2001:df3:7b80::/48

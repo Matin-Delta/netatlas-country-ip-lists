@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/gb
 # Data: https://netatlas.negincloud.com/json_lists/gb.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 8288 | IPv6 prefixes: 2017
+# IPv4 prefixes: 8287 | IPv6 prefixes: 2016
 /ip firewall address-list remove [/ip firewall address-list find list=GB]
 /ip firewall address-list
 :do { add address=1.186.0.0/16 list=GB} on-error={}
@@ -2741,7 +2741,6 @@
 :do { add address=94.119.64.0/18 list=GB} on-error={}
 :do { add address=94.119.128.0/17 list=GB} on-error={}
 :do { add address=94.125.16.0/21 list=GB} on-error={}
-:do { add address=94.125.32.0/21 list=GB} on-error={}
 :do { add address=94.125.128.0/21 list=GB} on-error={}
 :do { add address=94.125.192.0/21 list=GB} on-error={}
 :do { add address=94.126.40.0/21 list=GB} on-error={}
@@ -8959,7 +8958,6 @@
 :do { add address=2a01:e840::/32 list=GB} on-error={}
 :do { add address=2a01:e980::/29 list=GB} on-error={}
 :do { add address=2a01:eb80::/29 list=GB} on-error={}
-:do { add address=2a01:ecc0::/29 list=GB} on-error={}
 :do { add address=2a01:ee80::/32 list=GB} on-error={}
 :do { add address=2a01:f480::/32 list=GB} on-error={}
 :do { add address=2a01:f8c0::/29 list=GB} on-error={}

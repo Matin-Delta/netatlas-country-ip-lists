@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/al
 # Data: https://netatlas.negincloud.com/json_lists/al.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 237 | IPv6 prefixes: 102
+# IPv4 prefixes: 237 | IPv6 prefixes: 103
 /ip firewall address-list remove [/ip firewall address-list find list=AL]
 /ip firewall address-list
 :do { add address=5.206.232.0/21 list=AL} on-error={}
@@ -262,6 +262,7 @@
 :do { add address=2a00:c160::/32 list=AL} on-error={}
 :do { add address=2a01:4160::/32 list=AL} on-error={}
 :do { add address=2a01:4f00::/32 list=AL} on-error={}
+:do { add address=2a01:81c0::/29 list=AL} on-error={}
 :do { add address=2a01:9d20::/29 list=AL} on-error={}
 :do { add address=2a01:a960::/32 list=AL} on-error={}
 :do { add address=2a02:dd00::/29 list=AL} on-error={}

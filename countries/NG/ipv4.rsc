@@ -109,6 +109,7 @@ add list="ng_ipv4" address=102.164.44.0/22
 add list="ng_ipv4" address=102.165.124.0/22
 add list="ng_ipv4" address=102.165.184.0/22
 add list="ng_ipv4" address=102.176.240.0/21
+add list="ng_ipv4" address=102.200.72.0/22
 add list="ng_ipv4" address=102.200.100.0/22
 add list="ng_ipv4" address=102.200.128.0/22
 add list="ng_ipv4" address=102.200.136.0/23

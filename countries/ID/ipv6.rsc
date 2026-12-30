@@ -105,6 +105,8 @@ add list="id_ipv6" address=2001:df0:d60::/48
 add list="id_ipv6" address=2001:df0:de0::/48
 add list="id_ipv6" address=2001:df0:e00::/48
 add list="id_ipv6" address=2001:df0:e80::/48
+add list="id_ipv6" address=2001:df0:f20::/48
+add list="id_ipv6" address=2001:df0:f60::/48
 add list="id_ipv6" address=2001:df0:1080::/48
 add list="id_ipv6" address=2001:df0:10c0::/48
 add list="id_ipv6" address=2001:df0:1340::/48

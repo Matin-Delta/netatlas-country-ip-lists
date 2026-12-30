@@ -98,6 +98,7 @@ add az_ipv4 149.126.112.0/20 -exist
 add az_ipv4 149.170.148.0/24 -exist
 add az_ipv4 149.255.144.0/20 -exist
 add az_ipv4 153.56.144.0/23 -exist
+add az_ipv4 153.56.146.0/24 -exist
 add az_ipv4 158.181.32.0/20 -exist
 add az_ipv4 160.202.24.0/22 -exist
 add az_ipv4 164.40.238.0/24 -exist

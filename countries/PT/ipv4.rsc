@@ -404,7 +404,6 @@ add list="pt_ipv4" address=213.190.192.0/19
 add list="pt_ipv4" address=213.205.64.0/19
 add list="pt_ipv4" address=213.228.128.0/18
 add list="pt_ipv4" address=217.28.143.0/24
-add list="pt_ipv4" address=217.65.73.0/24
 add list="pt_ipv4" address=217.70.64.0/20
 add list="pt_ipv4" address=217.129.0.0/16
 add list="pt_ipv4" address=217.168.112.0/21

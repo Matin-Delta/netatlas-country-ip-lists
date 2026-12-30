@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/ps
 # Data: https://netatlas.negincloud.com/json_lists/ps.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 244 | IPv6 prefixes: 46
+# IPv4 prefixes: 243 | IPv6 prefixes: 46
 /ip firewall address-list remove [/ip firewall address-list find list=PS]
 /ip firewall address-list
 :do { add address=1.178.112.0/20 list=PS} on-error={}
@@ -135,7 +135,6 @@
 :do { add address=149.126.88.0/21 list=PS} on-error={}
 :do { add address=150.253.32.0/19 list=PS} on-error={}
 :do { add address=151.252.96.0/21 list=PS} on-error={}
-:do { add address=152.89.40.0/22 list=PS} on-error={}
 :do { add address=152.89.156.0/22 list=PS} on-error={}
 :do { add address=158.140.16.0/20 list=PS} on-error={}
 :do { add address=158.140.64.0/18 list=PS} on-error={}

@@ -2,7 +2,7 @@
 # Source: https://netatlas.negincloud.com/downloads/sg
 # Data: https://netatlas.negincloud.com/json_lists/sg.json
 # Managed by netatlas-country-ip-lists | NeginCloud / NetAtlas
-# IPv4 prefixes: 1767 | IPv6 prefixes: 486
+# IPv4 prefixes: 1765 | IPv6 prefixes: 486
 /ip firewall address-list remove [/ip firewall address-list find list=SG]
 /ip firewall address-list
 :do { add address=1.21.224.0/19 list=SG} on-error={}
@@ -312,7 +312,6 @@
 :do { add address=103.11.188.0/22 list=SG} on-error={}
 :do { add address=103.11.200.0/22 list=SG} on-error={}
 :do { add address=103.12.2.0/24 list=SG} on-error={}
-:do { add address=103.12.182.0/23 list=SG} on-error={}
 :do { add address=103.13.128.0/22 list=SG} on-error={}
 :do { add address=103.13.172.0/22 list=SG} on-error={}
 :do { add address=103.14.32.0/22 list=SG} on-error={}
@@ -431,7 +430,6 @@
 :do { add address=103.75.175.0/24 list=SG} on-error={}
 :do { add address=103.75.216.0/22 list=SG} on-error={}
 :do { add address=103.76.30.0/24 list=SG} on-error={}
-:do { add address=103.76.36.0/22 list=SG} on-error={}
 :do { add address=103.77.130.0/23 list=SG} on-error={}
 :do { add address=103.77.140.0/22 list=SG} on-error={}
 :do { add address=103.77.200.0/24 list=SG} on-error={}
@@ -843,7 +841,6 @@
 :do { add address=116.193.0.0/21 list=SG} on-error={}
 :do { add address=116.197.192.0/18 list=SG} on-error={}
 :do { add address=116.206.24.0/22 list=SG} on-error={}
-:do { add address=116.206.76.0/22 list=SG} on-error={}
 :do { add address=116.206.148.0/24 list=SG} on-error={}
 :do { add address=116.206.150.0/24 list=SG} on-error={}
 :do { add address=116.206.204.0/22 list=SG} on-error={}
@@ -1721,6 +1718,7 @@
 :do { add address=212.108.122.0/24 list=SG} on-error={}
 :do { add address=213.177.170.0/24 list=SG} on-error={}
 :do { add address=213.250.128.0/18 list=SG} on-error={}
+:do { add address=216.7.64.0/20 list=SG} on-error={}
 :do { add address=216.19.0.0/18 list=SG} on-error={}
 :do { add address=216.163.184.0/22 list=SG} on-error={}
 :do { add address=216.200.188.0/22 list=SG} on-error={}

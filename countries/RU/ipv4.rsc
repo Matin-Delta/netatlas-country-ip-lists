@@ -512,7 +512,6 @@ add list="ru_ipv4" address=37.208.64.0/20
 add list="ru_ipv4" address=37.208.96.0/21
 add list="ru_ipv4" address=37.208.120.0/21
 add list="ru_ipv4" address=37.209.224.0/20
-add list="ru_ipv4" address=37.209.240.0/21
 add list="ru_ipv4" address=37.220.80.0/21
 add list="ru_ipv4" address=37.220.152.0/21
 add list="ru_ipv4" address=37.220.160.0/21
@@ -937,6 +936,7 @@ add list="ru_ipv4" address=46.173.0.0/20
 add list="ru_ipv4" address=46.173.16.0/21
 add list="ru_ipv4" address=46.173.24.0/22
 add list="ru_ipv4" address=46.173.28.0/23
+add list="ru_ipv4" address=46.173.31.0/24
 add list="ru_ipv4" address=46.173.32.0/19
 add list="ru_ipv4" address=46.173.176.0/20
 add list="ru_ipv4" address=46.173.208.0/20
@@ -1175,8 +1175,7 @@ add list="ru_ipv4" address=77.88.0.0/18
 add list="ru_ipv4" address=77.91.64.0/21
 add list="ru_ipv4" address=77.91.72.0/22
 add list="ru_ipv4" address=77.91.78.0/23
-add list="ru_ipv4" address=77.91.84.0/22
-add list="ru_ipv4" address=77.91.88.0/21
+add list="ru_ipv4" address=77.91.80.0/20
 add list="ru_ipv4" address=77.91.192.0/21
 add list="ru_ipv4" address=77.91.208.0/24
 add list="ru_ipv4" address=77.91.224.0/21
@@ -6324,7 +6323,6 @@ add list="ru_ipv4" address=185.229.8.0/22
 add list="ru_ipv4" address=185.229.122.0/23
 add list="ru_ipv4" address=185.229.184.0/22
 add list="ru_ipv4" address=185.229.192.0/22
-add list="ru_ipv4" address=185.229.205.0/24
 add list="ru_ipv4" address=185.229.232.0/22
 add list="ru_ipv4" address=185.230.140.0/22
 add list="ru_ipv4" address=185.230.188.0/22
