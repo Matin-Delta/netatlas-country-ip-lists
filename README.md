@@ -47,6 +47,51 @@ RouterOS combined country files preserve existing uppercase country list names (
 
 For Linux, ipset exports are additive (not an exact replacement of an existing set); review old entries and manage replacement explicitly. nftables exports define variables, not firewall rules. FortiOS scripts create/update address objects and a group; hardware, software versions and object/group size limits vary. Test all vendor exports in a lab before production. An empty address family has an empty CIDR file and comment-only CLI files, never a destructive removal.
 
+### Validate CIDR lists before firewall imports
+
+Download both address families from the **same immutable Git commit** to avoid mixing snapshots. Copy the full commit SHA from the repository's commit page, replace `REPLACE_WITH_COMMIT_SHA` below, and run in a new working directory. Only continue if both downloads succeed.
+
+```bash
+ref=REPLACE_WITH_COMMIT_SHA
+base="https://raw.githubusercontent.com/mahdintm/netatlas-country-ip-lists/$ref/countries/DE"
+curl -fLsS "$base/ipv4.cidr" -o de-ipv4.cidr &&
+curl -fLsS "$base/ipv6.cidr" -o de-ipv6.cidr
+```
+
+Use Python 3's standard library to check every nonblank line, reject non-CIDR values, host bits and incorrect address families, and report the number of prefixes:
+
+```bash
+python3 - de-ipv4.cidr de-ipv6.cidr <<'PY'
+import ipaddress
+import sys
+from pathlib import Path
+
+for filename, family in zip(sys.argv[1:], (4, 6)):
+    count = 0
+    with Path(filename).open(encoding="ascii") as stream:
+        for lineno, raw in enumerate(stream, 1):
+            prefix = raw.strip()
+            if not prefix:
+                continue
+            try:
+                if "%" in prefix or "/" not in prefix or not prefix.rsplit("/", 1)[1].isdigit():
+                    raise ValueError("expected an unscoped CIDR prefix")
+                network = ipaddress.ip_network(prefix, strict=True)
+                if network.version != family:
+                    raise ValueError(f"expected IPv{family}")
+            except ValueError as exc:
+                raise SystemExit(f"{filename}:{lineno}: {exc}") from None
+            count += 1
+    if not count:
+        raise SystemExit(f"{filename}: empty list; review before replacing any firewall set")
+    print(f"{filename}: {count} valid IPv{family} prefixes")
+PY
+```
+
+**Do not import if validation exits with an error.** An empty family can be legitimate, but this example intentionally stops on it so an operator can investigate before replacing an existing firewall set. Compare prefix counts and differences against the last known-good snapshot, retain a backup, and test the vendor-specific import in a lab before deploying. These checks validate syntax and address family only; they do not establish dataset completeness, geo-location accuracy, or firewall policy correctness. They do not modify firewall rules.
+
+برای شبکه‌های عملیاتی: هر دو فایل را از یک commit دریافت کنید، نتیجهٔ اعتبارسنجی را بررسی کنید و در صورت خطا یا خالی بودن لیست، قبل از جایگزینی لیست فایروال علت را بررسی کنید. تعداد پیشوندها را با نسخهٔ سالم قبلی مقایسه کرده و ابتدا در محیط آزمایشی تست کنید.
+
 ## ♻️ Automated synchronization
 
 The workflow checks NetAtlas every 15 minutes (GitHub Actions scheduling is best effort), on generator changes, or by manual dispatch. It discovers all available country codes, validates each JSON source and CIDR prefix, exports all file formats, and commits only when content actually changes. Automated data commits identify Mahdi Nemati as the project maintainer/author identity and GitHub Actions as the automated committer; these are not manual edits. If a download or validation fails, the last committed dataset remains intact. GitHub Pages serves the same generated snapshot.
@@ -73,7 +118,7 @@ No external Python libraries required. Generated files normalize addresses and d
 
 ## 🇮🇷 راهنمای فارسی (دانلود رنج آی‌پی ایران برای میکروتیک، فورتی‌گیت و لینوکس)
 
-تمام لیست‌های این ریپو هر روز به‌صورت خودکار از سرویس رایگان **[نت‌اطلس (NetAtlas)](https://netatlas.negincloud.com/fa)** همگام‌سازی می‌شوند (داده مستقیم از RIPE NCC، APNIC، ARIN، AFRINIC و LACNIC):
+همگام‌سازی خودکار این ریپو هر ۱۵ دقیقه زمان‌بندی شده است (اجرای دقیق به GitHub Actions بستگی دارد). تمام لیست‌ها از سرویس رایگان **[نت‌اطلس (NetAtlas)](https://netatlas.negincloud.com/fa)** همگام‌سازی می‌شوند (داده مستقیم از RIPE NCC، APNIC، ARIN، AFRINIC و LACNIC):
 
 - **[دانلود رنج آی‌پی ایران برای میکروتیک (RouterOS / FortiGate / ipset / nftables)](https://netatlas.negincloud.com/fa/downloads/ir)**
 - **[فهرست کامل شبکه‌های ایران (۸۶۳ شماره AS)](https://netatlas.negincloud.com/fa/asn-lookup/ir/1)**
