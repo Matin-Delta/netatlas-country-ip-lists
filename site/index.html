@@ -1,26 +1,104 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NetAtlas — Free Country IP Lists | IPv4, IPv6, MikroTik, FortiOS & Linux</title>
-<meta name="description" content="Download country IP ranges in CIDR, MikroTik RouterOS, FortiOS, nftables, ipset and JSON. Free IPv4 and IPv6 files synchronized from NetAtlas by NeginCloud.">
-<link rel="canonical" href="https://mahdintm.github.io/netatlas-country-ip-lists/">
-<meta property="og:title" content="NetAtlas Country IP Lists">
-<meta property="og:description" content="Free country IP lists for network engineers and automation.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://mahdintm.github.io/netatlas-country-ip-lists/">
-<link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetAtlas — Free Country IP Lists | IPv4, IPv6, MikroTik, FortiOS &amp; Linux</title>
+  <meta name="description" content="Download country IP ranges in CIDR, MikroTik RouterOS, FortiOS, nftables, ipset and JSON. Free IPv4 and IPv6 files synchronized from NetAtlas by NeginCloud.">
+  <link rel="canonical" href="https://mahdintm.github.io/netatlas-country-ip-lists/">
+  <meta property="og:title" content="NetAtlas Country IP Lists">
+  <meta property="og:description" content="Free country IP lists for network engineers and automation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mahdintm.github.io/netatlas-country-ip-lists/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-<header><nav><a class="brand" href="https://netatlas.negincloud.com/"><span class="mark">N</span> NetAtlas <small>by NeginCloud</small></a><div class="navlinks"><a href="https://netatlas.negincloud.com/downloads">Original data source ↗</a><a href="https://github.com/mahdintm/netatlas-country-ip-lists">GitHub ↗</a></div></nav></header>
-<main>
-<section class="hero"><p class="eyebrow"><span class="dot"></span> OPEN NETWORK DATA</p><h1>Country IP lists.<br><em>Ready to deploy.</em></h1><p class="intro">Download IPv4 and IPv6 network prefixes for firewalls, routers and infrastructure automation. Powered by the NetAtlas country catalog.</p><div class="hero-actions"><a class="primary" href="#downloads">Browse downloads ↓</a><a class="secondary" href="https://netatlas.negincloud.com/downloads">Explore NetAtlas ↗</a></div><div class="stats">{{STATS}}</div></section>
-<section id="downloads"><div class="section-head"><div><h2>Country downloads</h2><p>Choose a country, address family and file format.</p></div><a href="countries/index.json">JSON manifest ↗</a></div>
-<div class="filters"><label>Search countries<input id="search" type="search" placeholder="Country name or code…"></label><label>Address family<select id="family"><option value="ipv4">IPv4</option><option value="ipv6">IPv6</option><option value="both">Both families</option></select></label><label>Format<select id="format"><option value="cidr">CIDR · plain text</option><option value="rsc">MikroTik · RouterOS</option><option value="conf">FortiOS · CLI</option><option value="nft">Linux · nftables</option><option value="ipset">Linux · ipset</option><option value="json">JSON · both families</option></select></label></div>
-<p class="status" id="status" aria-live="polite">{{COUNT}} regions · IPv4 CIDR</p>
-<div class="table-wrap"><table><thead><tr><th>Country / region</th><th>IPv4 prefixes</th><th>IPv6 prefixes</th><th>Download</th><th>Source</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
-</section>
-<section class="note"><h2>Designed for network automation</h2><p>Use raw CIDR files for generic firewalls and custom scripts; RouterOS for MikroTik, FortiOS CLI for FortiGate, and nftables or ipset for Linux. JSON contains both address families. Review generated configurations and test in a lab before deploying.</p><p>Data is derived from the <a href="https://netatlas.negincloud.com/downloads">official NetAtlas downloads</a>. GitHub Actions checks for changes every 15 minutes on a best-effort schedule. IP allocation data is not a guarantee of geographic location.</p></section>
-</main><footer><span>NetAtlas · <a href="https://negincloud.com/">NeginCloud</a></span><a href="https://github.com/mahdintm/netatlas-country-ip-lists">Repository & documentation ↗</a></footer>
-</body></html>
+  <a class="skip-link" href="#downloads">Skip to downloads</a>
+  <header>
+    <nav class="container" aria-label="Primary">
+      <a class="brand" href="https://netatlas.negincloud.com/">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        <span>NetAtlas <small>by NeginCloud</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="https://netatlas.negincloud.com/downloads">Data source <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/mahdintm/netatlas-country-ip-lists">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Country IP lists</h1>
+        <p>Download IPv4 and IPv6 network prefixes for firewalls, routers and infrastructure automation.</p>
+      </div>
+      <div class="stats">{{STATS}}</div>
+    </section>
+
+    <section id="downloads" aria-labelledby="downloads-title" tabindex="-1">
+      <div class="section-head">
+        <h2 id="downloads-title">Country downloads</h2>
+        <a href="countries/index.json">JSON manifest <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="catalog">
+        <div class="filters" id="filters" hidden>
+          <label>Search countries
+            <input id="search" type="search" placeholder="Name or country code" autocomplete="off" spellcheck="false">
+          </label>
+          <label>Address family
+            <select id="family">
+              <option value="ipv4">IPv4</option>
+              <option value="ipv6">IPv6</option>
+              <option value="both">Both families</option>
+            </select>
+          </label>
+          <label>File format
+            <select id="format">
+              <option value="cidr">CIDR · plain text</option>
+              <option value="rsc">MikroTik · RouterOS</option>
+              <option value="conf">FortiOS · CLI</option>
+              <option value="nft">Linux · nftables</option>
+              <option value="ipset">Linux · ipset</option>
+              <option value="json">JSON · IPv4 + IPv6</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="status" id="status" role="status">{{COUNT}} regions · IPv4 · CIDR</p>
+        <noscript><p class="status">JavaScript enables search and format selection. All file paths are in the JSON manifest.</p></noscript>
+        <table id="country-table" role="table" aria-labelledby="downloads-title">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Country / region</th>
+              <th scope="col" role="columnheader">IPv4 prefixes</th>
+              <th scope="col" role="columnheader">IPv6 prefixes</th>
+              <th scope="col" role="columnheader">Files</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">{{ROWS}}</tbody>
+        </table>
+
+        <div class="empty" id="empty" hidden>
+          <p>Try a different country name or two-letter code.</p>
+          <button type="button" id="clear-search">Clear search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="note" aria-labelledby="formats-title">
+      <h2 id="formats-title">About the downloads</h2>
+      <p>Use CIDR for plain-text prefix lists, RouterOS for MikroTik, FortiOS CLI for FortiGate, and nftables or ipset for Linux. JSON includes both address families. Review generated configurations and test them before deploying.</p>
+      <p>GitHub Actions checks the <a href="https://netatlas.negincloud.com/downloads">NetAtlas source</a> every 15 minutes on a best-effort schedule. IP allocation data does not guarantee physical location.</p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>NetAtlas by <a href="https://negincloud.com/">NeginCloud</a></span>
+    <a href="https://github.com/mahdintm/netatlas-country-ip-lists">Repository &amp; documentation <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
